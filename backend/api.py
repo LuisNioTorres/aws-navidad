@@ -86,7 +86,7 @@ def actualizar(id_, datos, baja=False):
     if actual is None:
         return None, "No existe"
     if not firma.es_valido(actual):
-        return None, "Registro comprometido (firma invalida). Restaure con la Maquina del Tiempo antes de editar."
+        return None, "Registro comprometido (firma invalida). El Guardian lo restaurara; intente de nuevo en unos segundos."
     nuevo = {k: v for k, v in actual.items() if k not in ("_firma", "_actualizado")}
     nuevo.update(validar(datos, parcial=True))
     if baja:
@@ -136,11 +136,6 @@ def handler(event, _ctx):
         if len(partes) == 2 and partes[0] == "solicitudes" and metodo in ("PUT", "DELETE"):
             item, err = actualizar(partes[1], cuerpo(event) if metodo == "PUT" else {}, baja=metodo == "DELETE")
             return resp(409 if err else 200, {"error": err} if err else item)
-        if partes == ["restaurar"] and metodo == "POST":
-            hasta = cuerpo(event).get("hasta")
-            res = restauracion.restaurar(hasta)
-            res["integridad"] = restauracion.verificar()
-            return resp(200, res)
         return resp(404, {"error": "Ruta no encontrada"})
     except ValueError as e:
         return resp(400, {"error": str(e)})

@@ -137,7 +137,7 @@ Resources:
             BatchSize: 100
             MaximumBatchingWindowInSeconds: 1
 
-  # El Guardian nace APAGADO (Enabled: false). Se enciende en vivo durante la demo.
+  # El Guardian protege la tabla desde el despliegue: escucha el Stream y revierte sabotajes.
   GuardianFunction:
     Type: AWS::Serverless::Function
     Properties:
@@ -156,7 +156,7 @@ Resources:
             StartingPosition: LATEST
             BatchSize: 100
             MaximumBatchingWindowInSeconds: 0
-            Enabled: false
+            Enabled: true
 
   HttpApi:
     Type: AWS::Serverless::HttpApi

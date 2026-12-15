@@ -1,6 +1,6 @@
 """Firma HMAC-SHA256 de cada registro y huella global de la tabla.
 
-Toda escritura legitima (app, Guardian, Maquina del Tiempo) sella el registro con
+Toda escritura legitima (app o Guardian) sella el registro con
 una firma calculada con una clave guardada en AWS Secrets Manager. Quien escriba
 directo en DynamoDB sin esa clave (el Grinch) no puede producir una firma valida.
 """

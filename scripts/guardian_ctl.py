@@ -1,5 +1,5 @@
 """Enciende o apaga el Guardian (event source mapping del Stream).
-Respaldo por si la consola esta lenta durante la demo.  Uso: python scripts/guardian_ctl.py on|off|estado"""
+Uso: python scripts/guardian_ctl.py on|off|estado"""
 import sys
 
 import boto3

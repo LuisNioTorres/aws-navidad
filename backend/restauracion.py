@@ -1,7 +1,7 @@
-"""Maquina del Tiempo + verificacion de integridad.
+"""Estado esperado, verificacion de integridad y restauracion.
 
-Estado esperado(T) = linea base (S3, Object Lock) + todos los cambios LEGITIMOS
-(firma valida) del diario inmutable en S3 hasta el instante T. Los borrados fisicos
+Estado esperado = linea base (S3, Object Lock) + todos los cambios LEGITIMOS
+(firma valida) del diario inmutable en S3. Los borrados fisicos
 nunca son legitimos: en el Polo Norte una baja es logica (_eliminado = true, firmada).
 """
 import json
@@ -33,10 +33,6 @@ def des(imagen):
     if not imagen:
         return None
     return {k: _des.deserialize(v) for k, v in imagen.items()}
-
-
-def iso_a_ms(iso):
-    return int(datetime.fromisoformat(iso.replace("Z", "+00:00")).timestamp() * 1000)
 
 
 def escanear():
@@ -73,7 +69,7 @@ def _leer(clave):
     return json.loads(s3.get_object(Bucket=bucket(), Key=clave)["Body"].read())
 
 
-def eventos(desde_ms, hasta_ms=None, margen_ms=120_000):
+def eventos(desde_ms, margen_ms=120_000):
     claves, kw = [], {"Bucket": bucket(), "Prefix": "diario/",
                       "StartAfter": "diario/%013d" % max(0, desde_ms - margen_ms)}
     while True:
@@ -82,13 +78,9 @@ def eventos(desde_ms, hasta_ms=None, margen_ms=120_000):
         if not r.get("IsTruncated"):
             break
         kw["ContinuationToken"] = r["NextContinuationToken"]
-    if hasta_ms is not None:
-        claves = [c for c in claves if int(c[7:20]) <= hasta_ms]
     with ThreadPoolExecutor(16) as ex:
         lotes = list(ex.map(_leer, claves))
     evs = [e for lote in lotes for e in lote]
-    if hasta_ms is not None:
-        evs = [e for e in evs if e["ts_ms"] <= hasta_ms]
     evs.sort(key=lambda e: (e["ts_ms"], int(e["seq"])))
     return evs
 
@@ -107,9 +99,9 @@ def ultimos_eventos(n=40):
 
 
 # estado esperado
-def estado_esperado(hasta_ms=None):
+def estado_esperado():
     base_ms, estado = cargar_lineabase()
-    for e in eventos(base_ms, hasta_ms):
+    for e in eventos(base_ms):
         if e["evento"] == "REMOVE":
             continue  # un borrado fisico nunca es legitimo
         nuevo = des(e.get("nuevo"))
@@ -155,46 +147,22 @@ def verificar():
     }
 
 
-def restaurar(hasta_iso=None):
-    """Devuelve la tabla al estado legitimo (opcionalmente al instante T)."""
-    hasta_ms = iso_a_ms(hasta_iso) if hasta_iso else None
-    esperado = estado_esperado(hasta_ms)
+def restaurar():
+    """Devuelve la tabla al estado legitimo. La usa scripts/reset_demo.py."""
+    esperado = estado_esperado()
     actual = {i["id_solicitud"]: i for i in escanear()}
-    t = tabla()
-    restaurados, eliminados, dados_de_baja = [], [], []
-
-    def nueva_version(reg):
-        # Volver a un instante pasado es un cambio legitimo nuevo: se re-firma con hora actual
-        # para que el diario lo registre y el historial siga siendo coherente.
-        reg = {k: v for k, v in reg.items() if k not in ("_firma", "_actualizado")}
-        return firma.sellar(reg)
-
-    with t.batch_writer() as bw:
+    restaurados, eliminados = [], []
+    with tabla().batch_writer() as bw:
         for id_, esp in esperado.items():
             act = actual.get(id_)
-            if act is not None and firma.canonico(act) == firma.canonico(esp) and firma.es_valido(act):
-                continue
-            if hasta_ms is None:
-                # Se respeta una edicion legitima mas reciente aun no registrada en el diario.
-                if act is not None and firma.es_valido(act) and act["_actualizado"] > esp["_actualizado"]:
+            if act is not None and firma.es_valido(act):
+                # Igual al esperado, o edicion legitima mas reciente aun no registrada en el diario.
+                if firma.canonico(act) == firma.canonico(esp) or act["_actualizado"] > esp["_actualizado"]:
                     continue
-                bw.put_item(Item=esp)
-            else:
-                if act is not None and firma.es_valido(act) and \
-                        firma.diferencias(esp, act) == []:
-                    continue
-                bw.put_item(Item=nueva_version(esp))
+            bw.put_item(Item=esp)
             restaurados.append(id_)
         for id_, act in actual.items():
-            if id_ in esperado:
-                continue
-            if firma.es_valido(act):
-                if hasta_ms is None or act.get("_eliminado"):
-                    continue  # registro legitimo recien creado
-                bw.put_item(Item=nueva_version({**act, "_eliminado": True}))
-                dados_de_baja.append(id_)
-            else:
+            if id_ not in esperado and not firma.es_valido(act):
                 bw.delete_item(Key={"id_solicitud": id_})
                 eliminados.append(id_)
-    return {"restaurados": restaurados, "intrusos_eliminados": eliminados,
-            "dados_de_baja": dados_de_baja}
+    return {"restaurados": restaurados, "intrusos_eliminados": eliminados}

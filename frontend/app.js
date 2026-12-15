@@ -121,22 +121,6 @@ async function verificar() {
   b.disabled = false;
 }
 
-async function restaurar() {
-  if (!(await asegurarLogin())) return;
-  const b = $("#btnRestaurar");
-  b.disabled = true; b.textContent = "Viajando en el tiempo…";
-  const t0 = performance.now();
-  try {
-    const h = $("#hasta").value;
-    const r = await api("/restaurar", { method: "POST", body: JSON.stringify(h ? { hasta: new Date(h).toISOString() } : {}) });
-    const seg = ((performance.now() - t0) / 1000).toFixed(1);
-    toast(`Máquina del Tiempo: <b>${r.restaurados.length}</b> restaurados, <b>${r.intrusos_eliminados.length}</b> intrusos eliminados en ${seg}s`);
-    pintarIntegridad(r.integridad);
-    await cargarSolicitudes();
-  } catch (e) { toast("Error: " + esc(e.message), true); }
-  b.disabled = false; b.textContent = "Máquina del Tiempo";
-}
-
 // Guardián, incidentes, diario
 async function cargarGuardian() {
   const g = await api("/guardian");
@@ -237,7 +221,6 @@ document.addEventListener("click", async (e) => {
   }
 });
 $("#btnVerificar").onclick = verificar;
-$("#btnRestaurar").onclick = restaurar;
 $("#btnNuevo").onclick = () => abrirForm(null);
 $("#btnLogin").onclick = () => { if (st.clave) { st.clave = ""; sessionStorage.removeItem("clave"); pintarLogin(); } else asegurarLogin(); };
 $("#chipVivo").onclick = () => { st.vivo = !st.vivo; $("#chipVivo").textContent = st.vivo ? "En vivo" : "En pausa"; $("#chipVivo").classList.toggle("pausa", !st.vivo); };
