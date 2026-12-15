@@ -88,7 +88,7 @@ function pintarTabla() {
       <td>${esc(i.pais)} · ${esc(i.ciudad)}</td><td>${esc(i.regalo)}</td><td>${esc(i.cantidad)}</td>
       <td>${esc(i.fecha_solicitud)}</td>
       <td><span class="estado e-${esc(String(i.estado_entrega).replaceAll(" ", "-"))}">${esc(i.estado_entrega)}</span></td>
-      <td>${i._valido ? '<span class="firma-ok" title="HMAC-SHA256 válida">✔ válida</span>' : '<span class="firma-mal" title="Escritura sin firma legítima">✖ alterado</span>'}</td>
+      <td>${i._valido ? '<span class="firma-ok" title="HMAC-SHA256 válida">Válida</span>' : '<span class="firma-mal" title="Escritura sin firma legítima">Alterada</span>'}</td>
       <td>${i._eliminado ? "" : `<button class="btn mini fantasma" data-ed="${esc(i.id_solicitud)}">Editar</button> <button class="btn mini fantasma" data-del="${esc(i.id_solicitud)}">Baja</button>`}</td>
     </tr>`;
   }).join("") || '<tr><td colspan="10" class="sub">Sin resultados.</td></tr>';
@@ -102,7 +102,7 @@ function pintarIntegridad(v) {
   const p = $("#panelIntegridad");
   p.classList.toggle("ok", v.integro);
   p.classList.toggle("mal", !v.integro);
-  $("#sello").textContent = v.integro ? "✔ Íntegro · " + v.total_esperado + " registros" : "✖ Comprometido";
+  $("#sello").textContent = v.integro ? "Íntegro, " + v.total_esperado + " registros" : "Comprometido";
   $("#hEsp").textContent = v.hash_esperado;
   $("#hAct").textContent = v.hash_actual;
   const nombres = { modificado: "modificados", eliminado: "eliminados", intruso: "intrusos", version_antigua: "versiones antiguas" };
@@ -124,17 +124,17 @@ async function verificar() {
 async function restaurar() {
   if (!(await asegurarLogin())) return;
   const b = $("#btnRestaurar");
-  b.disabled = true; b.textContent = "⏳ Viajando en el tiempo…";
+  b.disabled = true; b.textContent = "Viajando en el tiempo…";
   const t0 = performance.now();
   try {
     const h = $("#hasta").value;
     const r = await api("/restaurar", { method: "POST", body: JSON.stringify(h ? { hasta: new Date(h).toISOString() } : {}) });
     const seg = ((performance.now() - t0) / 1000).toFixed(1);
-    toast(`⏳ Máquina del Tiempo: <b>${r.restaurados.length}</b> restaurados, <b>${r.intrusos_eliminados.length}</b> intrusos eliminados en ${seg}s`);
+    toast(`Máquina del Tiempo: <b>${r.restaurados.length}</b> restaurados, <b>${r.intrusos_eliminados.length}</b> intrusos eliminados en ${seg}s`);
     pintarIntegridad(r.integridad);
     await cargarSolicitudes();
   } catch (e) { toast("Error: " + esc(e.message), true); }
-  b.disabled = false; b.textContent = "⏳ Máquina del Tiempo";
+  b.disabled = false; b.textContent = "Máquina del Tiempo";
 }
 
 // Guardián, incidentes, diario
@@ -142,7 +142,7 @@ async function cargarGuardian() {
   const g = await api("/guardian");
   const c = $("#chipGuardian");
   const on = g.estado === "Enabled" || g.estado === "Enabling";
-  c.textContent = "🛡 Guardián: " + ({ Enabled: "ACTIVO", Enabling: "ACTIVANDO…", Disabled: "APAGADO", Disabling: "APAGANDO…" }[g.estado] || g.estado);
+  c.textContent = "Guardián " + ({ Enabled: "activo", Enabling: "activándose…", Disabled: "apagado", Disabling: "apagándose…" }[g.estado] || g.estado);
   c.className = "chip " + (on ? "on" : "off");
 }
 
@@ -152,7 +152,7 @@ async function cargarIncidentes() {
   const vistos = st.incidentesVistos || new Set();
   const nuevos = inc.filter((i) => !vistos.has(i.sk));
   if (!primera && nuevos.length) {
-    toast(`🛡 <b>Guardián:</b> ${nuevos.length} ataque(s) del Grinch revertidos automáticamente`);
+    toast(`<b>Guardián:</b> ${nuevos.length} ataque(s) del Grinch revertidos automáticamente`);
     nuevos.forEach((i) => st.flash.add(i.id));
   }
   st.incidentesVistos = new Set(inc.map((i) => i.sk));
@@ -170,7 +170,7 @@ async function cargarDiario() {
   $("#diario").innerHTML = ev.length ? ev.map((e) => {
     const ok = e.evento !== "REMOVE" && e.firma_valida;
     return `<li><time>${hora(e.ts_ms)}</time><b>${esc(e.id)}</b> ${nom[e.evento]} ·
-      <span class="${ok ? "ok" : "mal"}">${ok ? "firma válida" : "SIN FIRMA LEGÍTIMA"}</span></li>`;
+      <span class="${ok ? "ok" : "mal"}">${ok ? "firma válida" : "sin firma legítima"}</span></li>`;
   }).join("") : '<li class="vacio">Sin cambios recientes.</li>';
 }
 
@@ -192,7 +192,7 @@ async function asegurarLogin() {
     };
   });
 }
-function pintarLogin() { $("#btnLogin").textContent = st.clave ? "🧝 Elfo autenticado" : "🔑 Entrar como elfo"; }
+function pintarLogin() { $("#btnLogin").textContent = st.clave ? "Elfo autenticado" : "Entrar como elfo"; }
 
 async function abrirForm(item) {
   if (!(await asegurarLogin())) return;
@@ -218,7 +218,7 @@ $("#form").addEventListener("submit", async (ev) => {
       ? await api("/solicitudes/" + st.editando, { method: "PUT", body: JSON.stringify(datos) })
       : await api("/solicitudes", { method: "POST", body: JSON.stringify(datos) });
     $("#dlgForm").close();
-    toast(`✔ ${esc(r.id_solicitud)} guardado y firmado`);
+    toast(`${esc(r.id_solicitud)} guardado y firmado`);
     st.flash.add(r.id_solicitud);
     await cargarSolicitudes();
   } catch (e) { $("#formError").textContent = e.message; }
@@ -240,7 +240,7 @@ $("#btnVerificar").onclick = verificar;
 $("#btnRestaurar").onclick = restaurar;
 $("#btnNuevo").onclick = () => abrirForm(null);
 $("#btnLogin").onclick = () => { if (st.clave) { st.clave = ""; sessionStorage.removeItem("clave"); pintarLogin(); } else asegurarLogin(); };
-$("#chipVivo").onclick = () => { st.vivo = !st.vivo; $("#chipVivo").textContent = st.vivo ? "● En vivo" : "❚❚ Pausado"; $("#chipVivo").classList.toggle("pausa", !st.vivo); };
+$("#chipVivo").onclick = () => { st.vivo = !st.vivo; $("#chipVivo").textContent = st.vivo ? "En vivo" : "En pausa"; $("#chipVivo").classList.toggle("pausa", !st.vivo); };
 $("#buscar").oninput = () => { st.pagina = 1; pintarTabla(); };
 $("#filtroEstado").onchange = $("#filtroPais").onchange = () => { st.pagina = 1; pintarTabla(); };
 $("#filtroEstado").innerHTML += ESTADOS.map((e) => `<option>${e}</option>`).join("");
@@ -259,16 +259,3 @@ async function ciclo() {
   setTimeout(ciclo, 2500);
 }
 ciclo().then(verificar);
-
-// Nieve
-(() => {
-  const c = $("#nieve"), x = c.getContext("2d");
-  let copos = [];
-  const tam = () => { c.width = innerWidth; c.height = innerHeight; copos = Array.from({ length: Math.min(140, innerWidth / 10) }, () => ({ x: Math.random() * c.width, y: Math.random() * c.height, r: Math.random() * 2 + .6, v: Math.random() * .6 + .25, d: Math.random() * 6 })); };
-  tam(); addEventListener("resize", tam);
-  (function f() {
-    x.clearRect(0, 0, c.width, c.height); x.fillStyle = "#fff";
-    for (const p of copos) { p.y += p.v; p.d += .01; p.x += Math.sin(p.d) * .3; if (p.y > c.height) { p.y = -4; p.x = Math.random() * c.width; } x.beginPath(); x.arc(p.x, p.y, p.r, 0, 7); x.fill(); }
-    requestAnimationFrame(f);
-  })();
-})();

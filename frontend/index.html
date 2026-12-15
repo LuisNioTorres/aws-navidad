@@ -3,26 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Polo Norte · Centro de Operaciones</title>
+  <title>Polo Norte, centro de operaciones</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <canvas id="nieve" aria-hidden="true"></canvas>
-
   <header class="top">
     <div class="marca">
-      <span class="estrella">✦</span>
-      <div>
-        <h1>Polo Norte <em>·</em> Centro de Operaciones</h1>
-        <p>Registros navideños en AWS, resistentes al Grinch</p>
-      </div>
+      <h1>Polo Norte</h1>
+      <p>Centro de operaciones navideñas</p>
     </div>
     <div class="chips">
       <span class="chip" id="chipGuardian" title="Lambda Guardián (DynamoDB Stream)">Guardián: …</span>
-      <span class="chip" id="chipVivo">● En vivo</span>
-      <button class="btn fantasma" id="btnLogin">🔑 Entrar como elfo</button>
+      <button class="chip" id="chipVivo" title="Pausar o reanudar la actualización">En vivo</button>
+      <button class="btn fantasma" id="btnLogin">Entrar como elfo</button>
     </div>
   </header>
 
@@ -41,8 +36,8 @@
         </div>
         <div class="conteo" id="conteo"></div>
         <div class="acciones">
-          <button class="btn" id="btnVerificar">🔍 Verificar integridad</button>
-          <button class="btn rojo" id="btnRestaurar">⏳ Máquina del Tiempo</button>
+          <button class="btn" id="btnVerificar">Verificar integridad</button>
+          <button class="btn secundario" id="btnRestaurar">Máquina del Tiempo</button>
           <input type="datetime-local" id="hasta" step="1" title="Opcional: restaurar al estado de este instante">
         </div>
         <ul class="problemas" id="problemas"></ul>
@@ -50,13 +45,13 @@
 
       <article class="panel">
         <header>
-          <h2>Guardián · incidentes</h2>
+          <h2>Incidentes del Guardián</h2>
           <span class="sub">Detección y reversión automáticas</span>
         </header>
         <ul class="feed" id="incidentes"><li class="vacio">Sin incidentes.</li></ul>
         <header class="sep">
           <h2>Diario inmutable</h2>
-          <span class="sub">S3 Object Lock · últimos 30 min</span>
+          <span class="sub">S3 Object Lock, últimos 30 min</span>
         </header>
         <ul class="feed diario" id="diario"></ul>
       </article>
@@ -69,13 +64,13 @@
           <input id="buscar" placeholder="Buscar nombre, ciudad, regalo, ID…">
           <select id="filtroEstado"><option value="">Todos los estados</option></select>
           <select id="filtroPais"><option value="">Todos los países</option></select>
-          <button class="btn" id="btnNuevo">＋ Nueva solicitud</button>
+          <button class="btn" id="btnNuevo">Nueva solicitud</button>
         </div>
       </header>
       <div class="tabla-wrap">
         <table>
           <thead><tr>
-            <th>ID</th><th>Niño/a</th><th>Edad</th><th>País · Ciudad</th><th>Regalo</th><th>Cant.</th><th>Fecha</th><th>Estado</th><th>Firma</th><th></th>
+            <th>ID</th><th>Niño/a</th><th>Edad</th><th>País y ciudad</th><th>Regalo</th><th>Cant.</th><th>Fecha</th><th>Estado</th><th>Firma</th><th></th>
           </tr></thead>
           <tbody id="filas"></tbody>
         </table>
@@ -84,7 +79,7 @@
     </section>
   </main>
 
-  <footer>Amazon DynamoDB · AWS Lambda · Amazon API Gateway · Amazon S3 (Object Lock) · Amazon CloudFront · Amazon SNS · AWS Secrets Manager · AWS SAM</footer>
+  <footer>Construido con Amazon DynamoDB, AWS Lambda, Amazon API Gateway, Amazon S3 (Object Lock), Amazon CloudFront, Amazon SNS, AWS Secrets Manager y AWS SAM.</footer>
 
   <dialog id="dlgForm">
     <form method="dialog" id="form">
