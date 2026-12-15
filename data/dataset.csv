@@ -1,0 +1,1001 @@
+id_solicitud,nombre,apellido,edad,pais,ciudad,regalo,cantidad,fecha_solicitud,estado_entrega
+NAV-0001,Camila,Rojas,16,Chile,Santiago,Bicicleta,1,2026-11-26,Listo para envio
+NAV-0002,Samuel,Rodriguez,3,Peru,Lima,Rompecabezas,1,2026-11-05,Pendiente
+NAV-0003,Daniela,Ramirez,17,Colombia,Cali,Tableta,2,2026-11-16,En preparacion
+NAV-0004,Bruno,Herrera,11,Venezuela,Maracaibo,Reloj inteligente,1,2026-11-21,Pendiente
+NAV-0005,Victoria,Campos,14,Ecuador,Quito,Camara instantanea,1,2026-11-08,En preparacion
+NAV-0006,David,Guerrero,16,Uruguay,Montevideo,Videojuego,1,2026-11-14,Entregado
+NAV-0007,Julieta,Cruz,13,Venezuela,Caracas,Set de pintura,1,2026-12-04,En preparacion
+NAV-0008,Alba,Pena,11,Argentina,Buenos Aires,Audifonos,1,2026-12-04,En preparacion
+NAV-0009,Felipe,Delgado,6,Chile,Santiago,Muneca,1,2026-12-06,Pendiente
+NAV-0010,Isabella,Gonzalez,6,Francia,Toulouse,Patines,1,2026-11-01,Pendiente
+NAV-0011,Samuel,Flores,8,Mexico,Monterrey,Libro de cuentos,2,2026-11-06,En preparacion
+NAV-0012,Lucia,Acosta,9,Peru,Lima,Carro de juguete,2,2026-12-06,Enviado
+NAV-0013,Leonardo,Silva,2,Brasil,Rio de Janeiro,Triciclo,1,2026-12-01,Listo para envio
+NAV-0014,Nicolas,Martinez,2,Argentina,Rosario,Sonajero,1,2026-11-19,Listo para envio
+NAV-0015,Santiago,Medina,2,Francia,Lyon,Muneca,1,2026-12-04,Pendiente
+NAV-0016,Andres,Molina,8,Francia,Lyon,Libro de cuentos,1,2026-11-30,Entregado
+NAV-0017,Mateo,Rios,3,Mexico,Puebla,Peluche,1,2026-11-29,En preparacion
+NAV-0018,Nicolas,Acosta,6,Peru,Arequipa,Rompecabezas,1,2026-11-22,Enviado
+NAV-0019,Valeria,Lopez,13,Argentina,Buenos Aires,Patines,1,2026-11-09,En preparacion
+NAV-0020,Bruno,Ramirez,17,Mexico,Monterrey,Audifonos,1,2026-12-06,Entregado
+NAV-0021,Gabriel,Lopez,4,Peru,Trujillo,Peluche,1,2026-12-13,En preparacion
+NAV-0022,Valentina,Pena,11,Chile,Santiago,Dron de juguete,1,2026-11-16,Enviado
+NAV-0023,Gabriela,Campos,4,Espana,Barcelona,Muneca,1,2026-12-05,En preparacion
+NAV-0024,Alba,Romero,1,Ecuador,Manta,Bloques de construccion,1,2026-11-16,Pendiente
+NAV-0025,Leonardo,Aguilar,16,Peru,Lima,Guitarra,1,2026-11-01,Listo para envio
+NAV-0026,Joaquin,Mendoza,17,Argentina,Buenos Aires,Juego de mesa,1,2026-11-19,En preparacion
+NAV-0027,Hugo,Garcia,5,Espana,Sevilla,Bicicleta,1,2026-11-07,Pendiente
+NAV-0028,Santiago,Cabrera,8,Brasil,Brasilia,Kit de ciencia,1,2026-11-29,Enviado
+NAV-0029,Alba,Fuentes,10,Argentina,Mendoza,Audifonos,1,2026-11-21,Listo para envio
+NAV-0030,Lucia,Castro,6,Colombia,Cali,Peluche,1,2026-11-26,Enviado
+NAV-0031,Nicolas,Gonzalez,8,Venezuela,Caracas,Patines,1,2026-12-09,Listo para envio
+NAV-0032,Lucia,Fuentes,11,Bolivia,Cochabamba,Videojuego,1,2026-12-05,Listo para envio
+NAV-0033,Tomas,Moreno,13,Venezuela,Caracas,Libro,1,2026-11-20,En preparacion
+NAV-0034,Gabriela,Flores,2,Venezuela,Maracaibo,Libro de cuentos,1,2026-11-09,Pendiente
+NAV-0035,Sara,Torres,15,Espana,Valencia,Guitarra,1,2026-12-09,Pendiente
+NAV-0036,Gabriela,Rios,17,Brasil,Rio de Janeiro,Reloj inteligente,3,2026-12-11,Listo para envio
+NAV-0037,Pablo,Fuentes,17,Argentina,Rosario,Mochila,1,2026-11-23,Listo para envio
+NAV-0038,Mateo,Rios,13,Chile,Concepcion,Patineta,1,2026-12-10,En preparacion
+NAV-0039,Elena,Cabrera,12,Mexico,Monterrey,Tableta,2,2026-11-02,Enviado
+NAV-0040,Martina,Paredes,4,Mexico,Puebla,Muneca,1,2026-11-11,Pendiente
+NAV-0041,Paula,Rodriguez,14,Chile,Concepcion,Set de Lego,1,2026-11-07,Entregado
+NAV-0042,Isabella,Cruz,4,Mexico,Monterrey,Triciclo,1,2026-12-11,En preparacion
+NAV-0043,Alejandro,Jimenez,4,Espana,Madrid,Muneca,1,2026-11-05,Enviado
+NAV-0044,Valeria,Rios,11,Bolivia,La Paz,Juego de mesa,1,2026-11-13,En preparacion
+NAV-0045,Martina,Perez,16,Brasil,Sao Paulo,Guitarra,1,2026-11-10,Listo para envio
+NAV-0046,Sebastian,Acosta,15,Francia,Toulouse,Mochila,1,2026-11-09,En preparacion
+NAV-0047,Antonella,Martinez,3,Ecuador,Manta,Plastilina,1,2026-11-29,Listo para envio
+NAV-0048,Sebastian,Torres,16,Brasil,Salvador,Tableta,1,2026-12-11,Pendiente
+NAV-0049,Julieta,Herrera,3,Argentina,Mendoza,Rompecabezas,1,2026-11-11,Pendiente
+NAV-0050,Thiago,Jimenez,1,Peru,Cusco,Pelota,1,2026-11-28,Enviado
+NAV-0051,Paula,Martinez,4,Venezuela,Maracaibo,Muneca,2,2026-11-06,Pendiente
+NAV-0052,Carla,Pena,9,Brasil,Brasilia,Muneca articulada,1,2026-12-09,Entregado
+NAV-0053,Joaquin,Mendoza,17,Peru,Lima,Reloj inteligente,1,2026-11-17,Enviado
+NAV-0054,Joaquin,Mendoza,17,Francia,Lyon,Libro,1,2026-12-08,Enviado
+NAV-0055,Julieta,Jimenez,15,Peru,Cusco,Libro,1,2026-12-09,Listo para envio
+NAV-0056,Thiago,Campos,8,Ecuador,Cuenca,Set de pintura,1,2026-12-11,En preparacion
+NAV-0057,Renata,Suarez,4,Bolivia,Cochabamba,Pelota,1,2026-11-25,Listo para envio
+NAV-0058,Ivan,Moreno,4,Brasil,Brasilia,Triciclo,1,2026-11-23,En preparacion
+NAV-0059,Alba,Molina,1,Brasil,Brasilia,Libro de cuentos,1,2026-11-01,Enviado
+NAV-0060,Lucas,Campos,12,Espana,Madrid,Reloj inteligente,2,2026-11-19,Pendiente
+NAV-0061,Antonella,Mendoza,2,Colombia,Barranquilla,Carro de juguete,1,2026-11-17,Listo para envio
+NAV-0062,Emma,Martinez,1,Mexico,Guadalajara,Sonajero,1,2026-11-24,Pendiente
+NAV-0063,Carla,Medina,15,Colombia,Bogota,Guitarra,1,2026-11-07,Listo para envio
+NAV-0064,Bruno,Martinez,14,Mexico,Ciudad de Mexico,Balon de futbol,1,2026-11-05,Enviado
+NAV-0065,Emiliano,Acosta,13,Ecuador,Guayaquil,Juego de mesa,1,2026-11-19,Enviado
+NAV-0066,Laura,Moreno,14,Brasil,Rio de Janeiro,Mochila,2,2026-11-27,Entregado
+NAV-0067,Hugo,Medina,10,Peru,Arequipa,Patineta,1,2026-11-04,Listo para envio
+NAV-0068,David,Moreno,3,Francia,Lyon,Triciclo,1,2026-11-19,Pendiente
+NAV-0069,Diego,Ruiz,4,Peru,Trujillo,Triciclo,1,2026-11-10,En preparacion
+NAV-0070,Ivan,Ortiz,7,Brasil,Sao Paulo,Rompecabezas,2,2026-11-13,Listo para envio
+NAV-0071,Paula,Vega,15,Espana,Madrid,Balon de futbol,2,2026-11-01,Listo para envio
+NAV-0072,Mariana,Acosta,12,Uruguay,Montevideo,Bicicleta,1,2026-11-17,Pendiente
+NAV-0073,Ana,Perez,3,Argentina,Buenos Aires,Rompecabezas,1,2026-11-30,Pendiente
+NAV-0074,Camila,Vargas,12,Peru,Cusco,Patines,1,2026-11-25,Enviado
+NAV-0075,Paula,Vargas,9,Uruguay,Montevideo,Videojuego,1,2026-11-24,Pendiente
+NAV-0076,Thiago,Sanchez,16,Colombia,Cali,Camara instantanea,1,2026-12-05,En preparacion
+NAV-0077,Benjamin,Ruiz,2,Chile,Valparaiso,Carro de juguete,1,2026-11-03,Listo para envio
+NAV-0078,Valeria,Vega,10,Peru,Lima,Patineta,1,2026-11-08,En preparacion
+NAV-0079,Santiago,Aguilar,9,Bolivia,Santa Cruz,Muneca articulada,1,2026-11-09,Listo para envio
+NAV-0080,Ivan,Suarez,2,Colombia,Bogota,Muneca,2,2026-12-12,En preparacion
+NAV-0081,Sofia,Rojas,7,Chile,Santiago,Peluche,1,2026-11-21,Enviado
+NAV-0082,Julieta,Rios,4,Argentina,Rosario,Plastilina,1,2026-12-10,Pendiente
+NAV-0083,Laura,Benitez,8,Ecuador,Manta,Set de Lego,2,2026-12-02,Enviado
+NAV-0084,Paula,Vargas,14,Ecuador,Cuenca,Dron de juguete,1,2026-12-04,Pendiente
+NAV-0085,Ivan,Lopez,12,Espana,Madrid,Tableta,1,2026-11-04,En preparacion
+NAV-0086,Pablo,Aguilar,2,Francia,Toulouse,Bloques de construccion,1,2026-12-12,En preparacion
+NAV-0087,Isabella,Herrera,12,Colombia,Barranquilla,Libro,1,2026-11-14,En preparacion
+NAV-0088,Laura,Garcia,9,Mexico,Ciudad de Mexico,Dron de juguete,1,2026-12-04,En preparacion
+NAV-0089,Renata,Sanchez,16,Brasil,Rio de Janeiro,Juego de mesa,1,2026-11-20,En preparacion
+NAV-0090,Daniel,Suarez,6,Argentina,Mendoza,Set de Lego,1,2026-11-13,En preparacion
+NAV-0091,Paula,Castro,3,Espana,Sevilla,Triciclo,1,2026-11-21,Enviado
+NAV-0092,Ana,Lopez,8,Venezuela,Caracas,Patines,1,2026-11-12,Pendiente
+NAV-0093,Benjamin,Morales,3,Francia,Marsella,Libro de cuentos,1,2026-11-30,Pendiente
+NAV-0094,Adrian,Ortiz,15,Ecuador,Guayaquil,Patineta,1,2026-11-18,En preparacion
+NAV-0095,Santiago,Cabrera,15,Brasil,Salvador,Camara instantanea,1,2026-11-27,En preparacion
+NAV-0096,Isabella,Torres,3,Colombia,Medellin,Carro de juguete,1,2026-11-21,Listo para envio
+NAV-0097,Carla,Ruiz,11,Mexico,Ciudad de Mexico,Libro,1,2026-11-11,Listo para envio
+NAV-0098,Valeria,Guerrero,9,Francia,Paris,Patines,1,2026-11-09,Enviado
+NAV-0099,Mateo,Romero,9,Argentina,Mendoza,Kit de ciencia,3,2026-12-10,Pendiente
+NAV-0100,Bruno,Garcia,12,Espana,Madrid,Tableta,1,2026-11-02,En preparacion
+NAV-0101,Hugo,Sanchez,2,Bolivia,La Paz,Carro de juguete,1,2026-11-04,Listo para envio
+NAV-0102,Emiliano,Torres,1,Uruguay,Montevideo,Peluche,1,2026-12-09,En preparacion
+NAV-0103,Benjamin,Silva,5,Francia,Marsella,Muneca,1,2026-11-13,Pendiente
+NAV-0104,Emiliano,Guerrero,2,Argentina,Buenos Aires,Triciclo,2,2026-11-26,En preparacion
+NAV-0105,Renata,Herrera,3,Colombia,Cali,Carro de juguete,1,2026-11-01,Enviado
+NAV-0106,Leonardo,Herrera,6,Ecuador,Guayaquil,Rompecabezas,1,2026-11-20,Listo para envio
+NAV-0107,Mateo,Garcia,1,Bolivia,Santa Cruz,Sonajero,1,2026-11-13,Pendiente
+NAV-0108,Sara,Gonzalez,15,Colombia,Cali,Dron de juguete,2,2026-11-12,En preparacion
+NAV-0109,Matias,Rios,8,Ecuador,Manta,Muneca,1,2026-11-06,Listo para envio
+NAV-0110,Emiliano,Aguilar,5,Uruguay,Montevideo,Patines,2,2026-12-02,Listo para envio
+NAV-0111,Lucia,Campos,6,Uruguay,Punta del Este,Pelota,1,2026-11-13,Listo para envio
+NAV-0112,Matias,Paredes,7,Francia,Paris,Libro de cuentos,1,2026-11-08,Enviado
+NAV-0113,Matias,Pena,12,Chile,Concepcion,Balon de futbol,1,2026-11-19,Enviado
+NAV-0114,Renata,Aguilar,16,Ecuador,Cuenca,Camara instantanea,1,2026-12-05,Pendiente
+NAV-0115,Renata,Morales,11,Ecuador,Cuenca,Audifonos,1,2026-12-02,Pendiente
+NAV-0116,Alejandro,Pena,14,Chile,Valparaiso,Juego de mesa,1,2026-12-06,Enviado
+NAV-0117,Isabella,Cruz,3,Peru,Arequipa,Carro de juguete,1,2026-11-15,Listo para envio
+NAV-0118,Julieta,Flores,14,Espana,Madrid,Juego de mesa,3,2026-12-10,Listo para envio
+NAV-0119,Noa,Jimenez,6,Ecuador,Quito,Carro de juguete,1,2026-11-02,Listo para envio
+NAV-0120,Nicolas,Guerrero,10,Peru,Arequipa,Dron de juguete,2,2026-11-02,Listo para envio
+NAV-0121,Emma,Perez,12,Ecuador,Manta,Videojuego,1,2026-11-08,En preparacion
+NAV-0122,Andres,Torres,11,Colombia,Bogota,Reloj inteligente,1,2026-12-11,Enviado
+NAV-0123,Martina,Cabrera,5,Brasil,Brasilia,Patines,2,2026-11-28,Entregado
+NAV-0124,Julieta,Sanchez,7,Bolivia,Santa Cruz,Mochila,1,2026-11-03,En preparacion
+NAV-0125,Bruno,Pena,17,Peru,Trujillo,Balon de futbol,1,2026-11-12,En preparacion
+NAV-0126,Tomas,Vega,4,Mexico,Ciudad de Mexico,Rompecabezas,1,2026-11-02,Pendiente
+NAV-0127,Andres,Vega,6,Peru,Trujillo,Plastilina,1,2026-11-22,En preparacion
+NAV-0128,Matias,Paredes,7,Argentina,Rosario,Bicicleta,1,2026-11-21,En preparacion
+NAV-0129,Diego,Delgado,11,Ecuador,Guayaquil,Bicicleta,1,2026-11-04,Listo para envio
+NAV-0130,Santiago,Aguilar,14,Mexico,Ciudad de Mexico,Camara instantanea,2,2026-11-08,Listo para envio
+NAV-0131,Victoria,Delgado,6,Argentina,Buenos Aires,Rompecabezas,1,2026-12-06,Enviado
+NAV-0132,Clara,Rios,12,Ecuador,Guayaquil,Tableta,1,2026-11-21,En preparacion
+NAV-0133,Gabriel,Martinez,9,Mexico,Ciudad de Mexico,Rompecabezas,1,2026-12-11,En preparacion
+NAV-0134,Tomas,Garcia,1,Peru,Arequipa,Sonajero,1,2026-11-11,Pendiente
+NAV-0135,Valentina,Ruiz,1,Brasil,Rio de Janeiro,Peluche,1,2026-11-17,En preparacion
+NAV-0136,Daniel,Perez,4,Chile,Concepcion,Muneca,1,2026-12-04,Pendiente
+NAV-0137,Renata,Martinez,5,Mexico,Guadalajara,Rompecabezas,1,2026-11-09,Listo para envio
+NAV-0138,Martina,Romero,4,Venezuela,Caracas,Libro de cuentos,1,2026-12-04,En preparacion
+NAV-0139,Andres,Cruz,13,Mexico,Puebla,Camara instantanea,1,2026-11-19,Listo para envio
+NAV-0140,Nicolas,Ortiz,1,Brasil,Salvador,Bloques de construccion,1,2026-11-21,En preparacion
+NAV-0141,Samuel,Sanchez,10,Bolivia,Santa Cruz,Balon de futbol,1,2026-11-05,Listo para envio
+NAV-0142,Gabriela,Mendoza,6,Uruguay,Punta del Este,Mochila,1,2026-11-26,Listo para envio
+NAV-0143,Alba,Cruz,13,Ecuador,Guayaquil,Libro,1,2026-11-15,Listo para envio
+NAV-0144,Pablo,Delgado,13,Venezuela,Maracaibo,Set de pintura,1,2026-12-07,Listo para envio
+NAV-0145,Mateo,Benitez,13,Brasil,Salvador,Guitarra,1,2026-11-28,Pendiente
+NAV-0146,Benjamin,Castro,9,Venezuela,Barquisimeto,Juego de mesa,1,2026-12-09,Enviado
+NAV-0147,Valeria,Gonzalez,6,Espana,Madrid,Mochila,1,2026-12-09,Enviado
+NAV-0148,Daniel,Vega,13,Argentina,Rosario,Libro,1,2026-11-03,Pendiente
+NAV-0149,Sofia,Rojas,8,Francia,Toulouse,Rompecabezas,1,2026-11-09,Pendiente
+NAV-0150,David,Navarro,14,Espana,Sevilla,Rompecabezas,1,2026-11-25,En preparacion
+NAV-0151,Adrian,Jimenez,12,Colombia,Bogota,Audifonos,1,2026-12-04,Enviado
+NAV-0152,Felipe,Suarez,6,Ecuador,Quito,Rompecabezas,1,2026-11-03,Enviado
+NAV-0153,Daniela,Herrera,15,Espana,Sevilla,Reloj inteligente,1,2026-11-01,Listo para envio
+NAV-0154,Thiago,Paredes,1,Uruguay,Salto,Pelota,1,2026-11-02,Pendiente
+NAV-0155,Nicolas,Garcia,6,Chile,Valparaiso,Carro de juguete,1,2026-11-06,En preparacion
+NAV-0156,Carla,Guerrero,14,Uruguay,Salto,Juego de mesa,1,2026-12-02,En preparacion
+NAV-0157,Bruno,Cabrera,17,Peru,Arequipa,Bicicleta,1,2026-11-18,Listo para envio
+NAV-0158,Lia,Moreno,7,Colombia,Cali,Muneca articulada,1,2026-11-25,Entregado
+NAV-0159,Hugo,Castro,9,Mexico,Ciudad de Mexico,Bicicleta,1,2026-12-01,En preparacion
+NAV-0160,Nicolas,Lopez,15,Francia,Marsella,Reloj inteligente,1,2026-11-24,Listo para envio
+NAV-0161,Emiliano,Campos,7,Argentina,Mendoza,Juego de mesa,1,2026-12-12,Enviado
+NAV-0162,Andres,Pena,12,Peru,Lima,Bicicleta,1,2026-11-14,En preparacion
+NAV-0163,Adrian,Suarez,6,Colombia,Barranquilla,Carro de juguete,1,2026-12-08,En preparacion
+NAV-0164,Valentina,Morales,6,Peru,Arequipa,Muneca articulada,3,2026-11-08,En preparacion
+NAV-0165,Alba,Paredes,6,Uruguay,Montevideo,Set de pintura,1,2026-11-02,Listo para envio
+NAV-0166,Lia,Fuentes,5,Bolivia,Santa Cruz,Balon de futbol,1,2026-11-12,En preparacion
+NAV-0167,Nicolas,Navarro,2,Francia,Toulouse,Muneca,2,2026-12-02,Pendiente
+NAV-0168,Sebastian,Paredes,17,Mexico,Puebla,Audifonos,1,2026-11-21,En preparacion
+NAV-0169,Lucas,Suarez,5,Espana,Valencia,Patines,1,2026-11-05,En preparacion
+NAV-0170,Carla,Ortiz,3,Argentina,Mendoza,Pelota,1,2026-12-07,Pendiente
+NAV-0171,Daniel,Navarro,14,Brasil,Sao Paulo,Mochila,1,2026-12-11,En preparacion
+NAV-0172,Alejandro,Perez,9,Venezuela,Maracaibo,Mochila,1,2026-11-01,En preparacion
+NAV-0173,Santiago,Delgado,4,Mexico,Puebla,Muneca,1,2026-11-02,Enviado
+NAV-0174,Thiago,Navarro,7,Francia,Toulouse,Muneca,1,2026-11-01,Listo para envio
+NAV-0175,Felipe,Navarro,3,Ecuador,Cuenca,Bloques de construccion,2,2026-11-20,En preparacion
+NAV-0176,Sebastian,Molina,13,Colombia,Barranquilla,Videojuego,1,2026-12-13,Listo para envio
+NAV-0177,Ivan,Martinez,8,Uruguay,Montevideo,Plastilina,1,2026-11-23,Listo para envio
+NAV-0178,Hugo,Fuentes,10,Uruguay,Montevideo,Rompecabezas,2,2026-11-05,En preparacion
+NAV-0179,Emma,Ortiz,17,Uruguay,Punta del Este,Tableta,1,2026-11-16,En preparacion
+NAV-0180,Benjamin,Paredes,3,Argentina,Cordoba,Libro de cuentos,1,2026-11-25,En preparacion
+NAV-0181,Sebastian,Rios,15,Uruguay,Punta del Este,Libro,1,2026-11-19,Pendiente
+NAV-0182,Gabriela,Mendoza,5,Argentina,Buenos Aires,Plastilina,1,2026-11-18,Enviado
+NAV-0183,Gabriel,Delgado,17,Ecuador,Cuenca,Tableta,1,2026-11-23,Listo para envio
+NAV-0184,Ivan,Rojas,14,Venezuela,Caracas,Juego de mesa,1,2026-11-21,Enviado
+NAV-0185,Joaquin,Castro,14,Colombia,Cali,Tableta,1,2026-11-23,En preparacion
+NAV-0186,Paula,Paredes,13,Colombia,Cali,Set de Lego,1,2026-12-08,Listo para envio
+NAV-0187,Clara,Cabrera,10,Peru,Lima,Videojuego,1,2026-12-13,Enviado
+NAV-0188,Valeria,Fuentes,7,Mexico,Ciudad de Mexico,Muneca,2,2026-11-15,Pendiente
+NAV-0189,Valeria,Moreno,1,Francia,Toulouse,Bloques de construccion,1,2026-12-06,Pendiente
+NAV-0190,Clara,Benitez,17,Bolivia,La Paz,Videojuego,1,2026-11-20,Listo para envio
+NAV-0191,Antonella,Martinez,9,Colombia,Medellin,Mochila,1,2026-12-12,Enviado
+NAV-0192,Carla,Rojas,9,Ecuador,Manta,Muneca articulada,2,2026-11-07,Listo para envio
+NAV-0193,Mariana,Vega,9,Mexico,Ciudad de Mexico,Libro,1,2026-11-29,En preparacion
+NAV-0194,Andres,Perez,12,Espana,Sevilla,Reloj inteligente,1,2026-11-18,En preparacion
+NAV-0195,Santiago,Flores,13,Espana,Barcelona,Kit de ciencia,3,2026-11-01,Pendiente
+NAV-0196,Ana,Navarro,6,Chile,Santiago,Set de pintura,1,2026-11-22,Pendiente
+NAV-0197,Hugo,Cruz,1,Peru,Trujillo,Bloques de construccion,1,2026-12-02,Pendiente
+NAV-0198,Sara,Salazar,13,Chile,Valparaiso,Tableta,1,2026-12-08,En preparacion
+NAV-0199,Sara,Campos,13,Bolivia,Santa Cruz,Balon de futbol,1,2026-12-12,Listo para envio
+NAV-0200,Daniela,Rios,12,Brasil,Salvador,Guitarra,1,2026-11-24,Pendiente
+NAV-0201,Diego,Rios,12,Argentina,Mendoza,Camara instantanea,1,2026-12-05,En preparacion
+NAV-0202,Diego,Martinez,16,Chile,Valparaiso,Dron de juguete,2,2026-11-17,Enviado
+NAV-0203,Santiago,Paredes,10,Chile,Valparaiso,Audifonos,1,2026-11-13,Pendiente
+NAV-0204,Lucas,Vargas,14,Bolivia,La Paz,Libro,1,2026-12-07,Pendiente
+NAV-0205,Matias,Fuentes,3,Francia,Paris,Libro de cuentos,1,2026-11-21,Listo para envio
+NAV-0206,Alejandro,Guerrero,15,Brasil,Sao Paulo,Bicicleta,1,2026-12-02,En preparacion
+NAV-0207,Daniela,Jimenez,15,Chile,Valparaiso,Tableta,1,2026-11-06,Pendiente
+NAV-0208,Elena,Benitez,1,Colombia,Medellin,Libro de cuentos,2,2026-11-14,Pendiente
+NAV-0209,Emiliano,Lopez,17,Mexico,Puebla,Juego de mesa,2,2026-11-18,Enviado
+NAV-0210,Lucia,Rojas,11,Colombia,Bogota,Libro,1,2026-12-07,Pendiente
+NAV-0211,Diego,Vega,7,Francia,Toulouse,Muneca articulada,1,2026-11-20,Pendiente
+NAV-0212,Valeria,Vargas,16,Colombia,Medellin,Libro,1,2026-11-11,En preparacion
+NAV-0213,Lia,Acosta,9,Brasil,Salvador,Set de pintura,1,2026-11-15,Pendiente
+NAV-0214,Mariana,Mendoza,6,Venezuela,Caracas,Muneca articulada,1,2026-11-03,En preparacion
+NAV-0215,Julieta,Flores,14,Argentina,Rosario,Patines,3,2026-11-14,Enviado
+NAV-0216,Diego,Navarro,4,Argentina,Buenos Aires,Muneca,2,2026-12-03,Enviado
+NAV-0217,Hugo,Ortiz,7,Chile,Concepcion,Carro de juguete,1,2026-11-22,En preparacion
+NAV-0218,Daniel,Martinez,16,Argentina,Rosario,Mochila,2,2026-11-25,Entregado
+NAV-0219,Santiago,Sanchez,13,Peru,Cusco,Camara instantanea,1,2026-11-10,Enviado
+NAV-0220,Hugo,Ramirez,1,Venezuela,Maracaibo,Bloques de construccion,1,2026-11-05,Listo para envio
+NAV-0221,Martina,Vega,3,Bolivia,Cochabamba,Triciclo,3,2026-11-22,Pendiente
+NAV-0222,Martina,Aguilar,8,Brasil,Sao Paulo,Libro de cuentos,1,2026-11-24,Enviado
+NAV-0223,Lia,Vega,5,Chile,Valparaiso,Patines,1,2026-11-20,Entregado
+NAV-0224,Tomas,Lopez,14,Ecuador,Quito,Dron de juguete,1,2026-12-11,Listo para envio
+NAV-0225,Gabriela,Cabrera,2,Francia,Marsella,Sonajero,2,2026-11-22,Listo para envio
+NAV-0226,Nicolas,Castro,15,Peru,Cusco,Camara instantanea,1,2026-12-04,Pendiente
+NAV-0227,Camila,Vega,8,Ecuador,Cuenca,Rompecabezas,1,2026-11-03,Listo para envio
+NAV-0228,Nicolas,Morales,17,Uruguay,Montevideo,Reloj inteligente,1,2026-11-18,En preparacion
+NAV-0229,Elena,Garcia,7,Ecuador,Manta,Patines,1,2026-12-10,En preparacion
+NAV-0230,Emiliano,Delgado,5,Peru,Cusco,Juego de mesa,1,2026-11-22,Pendiente
+NAV-0231,Samuel,Ortiz,10,Chile,Valparaiso,Set de Lego,1,2026-12-13,En preparacion
+NAV-0232,Alejandro,Delgado,12,Colombia,Medellin,Mochila,1,2026-11-11,En preparacion
+NAV-0233,Ivan,Vargas,3,Francia,Toulouse,Peluche,1,2026-11-13,Listo para envio
+NAV-0234,Clara,Herrera,15,Mexico,Puebla,Bicicleta,1,2026-11-27,En preparacion
+NAV-0235,Sara,Guerrero,17,Ecuador,Manta,Dron de juguete,1,2026-11-08,Listo para envio
+NAV-0236,Renata,Perez,7,Venezuela,Caracas,Mochila,1,2026-12-08,Pendiente
+NAV-0237,Alejandro,Herrera,6,Brasil,Salvador,Mochila,1,2026-12-01,En preparacion
+NAV-0238,Felipe,Torres,7,Ecuador,Manta,Peluche,3,2026-11-29,En preparacion
+NAV-0239,Joaquin,Ruiz,15,Mexico,Monterrey,Juego de mesa,1,2026-12-02,Pendiente
+NAV-0240,Hugo,Acosta,10,Mexico,Ciudad de Mexico,Videojuego,1,2026-11-08,Entregado
+NAV-0241,Sara,Flores,2,Argentina,Mendoza,Sonajero,1,2026-11-09,En preparacion
+NAV-0242,Alejandro,Ramirez,6,Brasil,Sao Paulo,Muneca,1,2026-12-12,Listo para envio
+NAV-0243,Emiliano,Molina,11,Francia,Lyon,Videojuego,2,2026-11-02,Pendiente
+NAV-0244,Julieta,Salazar,12,Chile,Concepcion,Bicicleta,1,2026-12-07,Listo para envio
+NAV-0245,Nicolas,Pena,7,Chile,Concepcion,Bicicleta,1,2026-11-29,Pendiente
+NAV-0246,Sebastian,Morales,16,Ecuador,Guayaquil,Guitarra,1,2026-12-02,En preparacion
+NAV-0247,Isabella,Vega,1,Espana,Sevilla,Peluche,2,2026-11-25,Pendiente
+NAV-0248,Thiago,Moreno,10,Argentina,Cordoba,Audifonos,1,2026-12-03,En preparacion
+NAV-0249,Noa,Suarez,4,Francia,Paris,Plastilina,1,2026-11-19,Pendiente
+NAV-0250,Alejandro,Benitez,5,Mexico,Puebla,Triciclo,2,2026-11-25,Pendiente
+NAV-0251,Laura,Acosta,2,Peru,Arequipa,Pelota,2,2026-11-22,En preparacion
+NAV-0252,Mariana,Gonzalez,9,Venezuela,Maracaibo,Dron de juguete,3,2026-12-02,Listo para envio
+NAV-0253,Lucia,Vargas,16,Bolivia,Santa Cruz,Patineta,1,2026-12-13,Listo para envio
+NAV-0254,Laura,Vargas,8,Espana,Madrid,Patineta,3,2026-11-20,Pendiente
+NAV-0255,Ana,Lopez,9,Espana,Madrid,Rompecabezas,1,2026-11-16,Pendiente
+NAV-0256,Andres,Romero,7,Colombia,Bogota,Mochila,1,2026-11-01,Pendiente
+NAV-0257,Paula,Castro,10,Uruguay,Montevideo,Bicicleta,1,2026-12-13,En preparacion
+NAV-0258,Valeria,Salazar,17,Francia,Marsella,Bicicleta,1,2026-12-13,Pendiente
+NAV-0259,Valeria,Morales,7,Bolivia,Santa Cruz,Muneca,1,2026-11-23,En preparacion
+NAV-0260,Laura,Flores,3,Peru,Cusco,Plastilina,1,2026-11-21,En preparacion
+NAV-0261,Emiliano,Jimenez,14,Brasil,Salvador,Balon de futbol,1,2026-11-27,En preparacion
+NAV-0262,Matias,Torres,2,Ecuador,Quito,Sonajero,1,2026-11-12,Enviado
+NAV-0263,Lucia,Rios,15,Uruguay,Salto,Videojuego,1,2026-11-26,En preparacion
+NAV-0264,Santiago,Cabrera,14,Uruguay,Punta del Este,Camara instantanea,1,2026-11-13,En preparacion
+NAV-0265,Andres,Benitez,3,Espana,Madrid,Carro de juguete,1,2026-11-18,En preparacion
+NAV-0266,Lucia,Aguilar,1,Uruguay,Punta del Este,Pelota,1,2026-11-30,Listo para envio
+NAV-0267,Nicolas,Sanchez,10,Uruguay,Salto,Dron de juguete,1,2026-12-12,En preparacion
+NAV-0268,Emiliano,Perez,1,Ecuador,Cuenca,Bloques de construccion,1,2026-12-06,En preparacion
+NAV-0269,Nicolas,Rios,1,Francia,Marsella,Pelota,2,2026-11-03,En preparacion
+NAV-0270,Samuel,Jimenez,10,Mexico,Ciudad de Mexico,Guitarra,2,2026-11-23,Pendiente
+NAV-0271,Lucas,Aguilar,6,Colombia,Barranquilla,Set de Lego,2,2026-12-05,Listo para envio
+NAV-0272,Tomas,Perez,14,Brasil,Sao Paulo,Set de Lego,1,2026-11-04,En preparacion
+NAV-0273,Valentina,Herrera,17,Francia,Toulouse,Videojuego,1,2026-11-17,En preparacion
+NAV-0274,Sebastian,Vega,16,Venezuela,Caracas,Guitarra,2,2026-11-09,En preparacion
+NAV-0275,Daniel,Benitez,13,Venezuela,Caracas,Patines,1,2026-11-29,Enviado
+NAV-0276,Leonardo,Paredes,1,Francia,Marsella,Pelota,1,2026-11-17,Listo para envio
+NAV-0277,Alba,Mendoza,5,Chile,Concepcion,Bicicleta,1,2026-11-09,Listo para envio
+NAV-0278,Sofia,Mendoza,6,Bolivia,La Paz,Balon de futbol,1,2026-11-06,Listo para envio
+NAV-0279,Lucas,Ruiz,15,Espana,Barcelona,Mochila,1,2026-12-06,En preparacion
+NAV-0280,Valentina,Vega,3,Francia,Lyon,Libro de cuentos,1,2026-11-22,En preparacion
+NAV-0281,Ivan,Suarez,13,Chile,Santiago,Balon de futbol,1,2026-11-02,En preparacion
+NAV-0282,Emma,Herrera,9,Chile,Valparaiso,Rompecabezas,1,2026-11-19,Pendiente
+NAV-0283,Paula,Vargas,16,Chile,Santiago,Audifonos,1,2026-11-03,Pendiente
+NAV-0284,Hugo,Cruz,6,Venezuela,Maracaibo,Mochila,1,2026-12-03,Pendiente
+NAV-0285,Lucas,Martinez,16,Chile,Santiago,Balon de futbol,1,2026-11-03,Pendiente
+NAV-0286,Lucas,Fuentes,5,Mexico,Guadalajara,Libro de cuentos,1,2026-11-24,Pendiente
+NAV-0287,Valentina,Sanchez,9,Francia,Lyon,Videojuego,1,2026-11-28,Pendiente
+NAV-0288,Clara,Romero,6,Chile,Santiago,Mochila,1,2026-11-23,Pendiente
+NAV-0289,Renata,Perez,8,Mexico,Ciudad de Mexico,Muneca,1,2026-11-20,Enviado
+NAV-0290,Renata,Rodriguez,7,Mexico,Ciudad de Mexico,Muneca articulada,3,2026-11-11,En preparacion
+NAV-0291,Bruno,Cabrera,3,Peru,Trujillo,Peluche,2,2026-11-08,Enviado
+NAV-0292,Alejandro,Navarro,5,Ecuador,Quito,Bicicleta,1,2026-12-06,Listo para envio
+NAV-0293,Sofia,Paredes,5,Brasil,Sao Paulo,Patines,1,2026-11-27,Listo para envio
+NAV-0294,Santiago,Sanchez,12,Francia,Toulouse,Audifonos,1,2026-11-09,En preparacion
+NAV-0295,Diego,Acosta,9,Uruguay,Montevideo,Plastilina,1,2026-11-25,Pendiente
+NAV-0296,Nicolas,Navarro,6,Ecuador,Quito,Plastilina,1,2026-12-01,Listo para envio
+NAV-0297,Lucia,Pena,4,Espana,Barcelona,Muneca,1,2026-11-07,Pendiente
+NAV-0298,Felipe,Ortiz,2,Ecuador,Quito,Bloques de construccion,3,2026-11-20,Pendiente
+NAV-0299,Victoria,Perez,6,Colombia,Medellin,Set de pintura,1,2026-12-01,Pendiente
+NAV-0300,Mateo,Acosta,16,Peru,Arequipa,Balon de futbol,2,2026-11-22,En preparacion
+NAV-0301,Felipe,Benitez,15,Venezuela,Barquisimeto,Tableta,2,2026-11-26,Listo para envio
+NAV-0302,Diego,Torres,4,Uruguay,Punta del Este,Pelota,2,2026-11-24,En preparacion
+NAV-0303,Clara,Gonzalez,5,Colombia,Bogota,Muneca articulada,1,2026-11-27,Pendiente
+NAV-0304,Matias,Acosta,17,Francia,Marsella,Tableta,1,2026-11-07,Pendiente
+NAV-0305,Martina,Gonzalez,11,Espana,Sevilla,Reloj inteligente,2,2026-11-08,En preparacion
+NAV-0306,Adrian,Perez,3,Peru,Trujillo,Bloques de construccion,1,2026-11-19,En preparacion
+NAV-0307,Hugo,Mendoza,12,Brasil,Sao Paulo,Tableta,1,2026-12-02,En preparacion
+NAV-0308,Mariana,Rodriguez,2,Chile,Concepcion,Libro de cuentos,1,2026-12-08,Entregado
+NAV-0309,Carla,Martinez,10,Mexico,Ciudad de Mexico,Libro,1,2026-12-02,Enviado
+NAV-0310,David,Medina,1,Colombia,Cali,Bloques de construccion,1,2026-12-08,Listo para envio
+NAV-0311,Daniel,Rodriguez,5,Ecuador,Cuenca,Patines,1,2026-12-08,En preparacion
+NAV-0312,Tomas,Morales,3,Chile,Valparaiso,Peluche,2,2026-11-03,Listo para envio
+NAV-0313,Elena,Cabrera,3,Uruguay,Salto,Bloques de construccion,1,2026-11-03,Pendiente
+NAV-0314,Renata,Guerrero,8,Bolivia,Santa Cruz,Juego de mesa,1,2026-11-13,En preparacion
+NAV-0315,Gabriel,Ortiz,10,Ecuador,Guayaquil,Audifonos,1,2026-11-20,Pendiente
+NAV-0316,Daniela,Morales,16,Francia,Lyon,Bicicleta,1,2026-11-25,Listo para envio
+NAV-0317,Noa,Torres,5,Bolivia,La Paz,Juego de mesa,1,2026-11-07,Pendiente
+NAV-0318,Alejandro,Morales,1,Chile,Santiago,Libro de cuentos,1,2026-11-01,En preparacion
+NAV-0319,Tomas,Castro,1,Venezuela,Maracaibo,Peluche,1,2026-11-07,Enviado
+NAV-0320,Matias,Aguilar,1,Colombia,Bogota,Libro de cuentos,1,2026-11-11,En preparacion
+NAV-0321,Alejandro,Pena,5,Argentina,Rosario,Balon de futbol,1,2026-11-04,Listo para envio
+NAV-0322,Felipe,Herrera,9,Brasil,Sao Paulo,Set de pintura,1,2026-11-06,Listo para envio
+NAV-0323,Mateo,Ramirez,7,Uruguay,Salto,Peluche,1,2026-11-18,Enviado
+NAV-0324,Julieta,Suarez,2,Bolivia,Cochabamba,Sonajero,1,2026-11-14,En preparacion
+NAV-0325,Renata,Perez,13,Ecuador,Quito,Audifonos,1,2026-11-18,Pendiente
+NAV-0326,Bruno,Rios,13,Bolivia,Cochabamba,Videojuego,1,2026-12-02,Listo para envio
+NAV-0327,Valeria,Benitez,12,Bolivia,Santa Cruz,Balon de futbol,1,2026-11-16,Listo para envio
+NAV-0328,Lucas,Paredes,5,Colombia,Barranquilla,Balon de futbol,3,2026-11-09,Pendiente
+NAV-0329,Paula,Silva,11,Francia,Paris,Muneca articulada,1,2026-12-06,Pendiente
+NAV-0330,Daniel,Delgado,8,Ecuador,Cuenca,Set de pintura,1,2026-11-22,Enviado
+NAV-0331,Emiliano,Navarro,5,Uruguay,Montevideo,Muneca articulada,1,2026-11-29,Listo para envio
+NAV-0332,Mariana,Rodriguez,7,Uruguay,Salto,Balon de futbol,1,2026-11-14,En preparacion
+NAV-0333,Felipe,Vega,17,Colombia,Cali,Dron de juguete,2,2026-11-05,Pendiente
+NAV-0334,Adrian,Silva,2,Mexico,Puebla,Muneca,1,2026-11-11,Pendiente
+NAV-0335,Sofia,Guerrero,5,Chile,Concepcion,Bicicleta,1,2026-11-28,Listo para envio
+NAV-0336,Victoria,Ortiz,2,Mexico,Monterrey,Pelota,1,2026-11-10,En preparacion
+NAV-0337,Adrian,Cruz,14,Chile,Santiago,Dron de juguete,1,2026-11-04,En preparacion
+NAV-0338,Clara,Perez,12,Colombia,Barranquilla,Audifonos,1,2026-11-22,En preparacion
+NAV-0339,Joaquin,Navarro,1,Brasil,Sao Paulo,Sonajero,1,2026-11-04,Pendiente
+NAV-0340,Felipe,Campos,8,Mexico,Puebla,Libro,1,2026-12-04,En preparacion
+NAV-0341,Matias,Vargas,13,Argentina,Mendoza,Mochila,2,2026-12-04,Listo para envio
+NAV-0342,Daniel,Sanchez,11,Chile,Valparaiso,Set de Lego,1,2026-11-24,Pendiente
+NAV-0343,Lia,Mendoza,13,Ecuador,Manta,Set de Lego,2,2026-11-03,Enviado
+NAV-0344,Camila,Campos,6,Mexico,Puebla,Mochila,2,2026-11-05,Pendiente
+NAV-0345,Andres,Rojas,8,Colombia,Barranquilla,Muneca articulada,1,2026-11-03,Listo para envio
+NAV-0346,Carla,Perez,9,Peru,Cusco,Patines,1,2026-11-24,Pendiente
+NAV-0347,Lia,Sanchez,11,Bolivia,Cochabamba,Patines,1,2026-11-13,En preparacion
+NAV-0348,Carla,Vargas,11,Uruguay,Punta del Este,Mochila,1,2026-11-25,En preparacion
+NAV-0349,Carla,Navarro,7,Colombia,Bogota,Libro de cuentos,1,2026-11-29,Entregado
+NAV-0350,Valeria,Paredes,1,Venezuela,Maracaibo,Sonajero,2,2026-11-10,Pendiente
+NAV-0351,Valentina,Ruiz,3,Espana,Valencia,Libro de cuentos,1,2026-11-07,Listo para envio
+NAV-0352,Bruno,Fuentes,8,Argentina,Rosario,Set de pintura,1,2026-11-25,En preparacion
+NAV-0353,Camila,Silva,11,Argentina,Rosario,Audifonos,1,2026-11-18,Listo para envio
+NAV-0354,Mariana,Ramirez,11,Chile,Santiago,Audifonos,1,2026-12-06,Listo para envio
+NAV-0355,Laura,Romero,13,Colombia,Cali,Reloj inteligente,1,2026-11-25,Listo para envio
+NAV-0356,Lia,Garcia,13,Argentina,Mendoza,Dron de juguete,2,2026-11-05,Listo para envio
+NAV-0357,Adrian,Jimenez,7,Brasil,Rio de Janeiro,Bicicleta,1,2026-12-05,En preparacion
+NAV-0358,Alba,Cruz,13,Mexico,Ciudad de Mexico,Audifonos,1,2026-11-20,Listo para envio
+NAV-0359,Clara,Molina,4,Francia,Toulouse,Muneca,1,2026-11-23,En preparacion
+NAV-0360,Noa,Guerrero,5,Espana,Madrid,Patines,1,2026-12-06,Listo para envio
+NAV-0361,Antonella,Ruiz,3,Peru,Lima,Peluche,1,2026-11-06,Pendiente
+NAV-0362,Alejandro,Ramirez,4,Ecuador,Cuenca,Peluche,1,2026-11-03,Pendiente
+NAV-0363,Isabella,Mendoza,15,Brasil,Rio de Janeiro,Tableta,1,2026-11-02,Pendiente
+NAV-0364,Mateo,Acosta,6,Argentina,Buenos Aires,Libro de cuentos,1,2026-11-21,Pendiente
+NAV-0365,Daniel,Guerrero,16,Argentina,Mendoza,Libro,1,2026-11-06,Enviado
+NAV-0366,Valeria,Salazar,13,Argentina,Cordoba,Audifonos,1,2026-11-18,En preparacion
+NAV-0367,Mariana,Rojas,12,Mexico,Guadalajara,Balon de futbol,2,2026-11-10,En preparacion
+NAV-0368,Valentina,Romero,11,Argentina,Buenos Aires,Kit de ciencia,1,2026-12-01,Listo para envio
+NAV-0369,Alejandro,Ruiz,10,Ecuador,Cuenca,Muneca articulada,1,2026-11-10,Pendiente
+NAV-0370,Laura,Silva,1,Argentina,Rosario,Sonajero,1,2026-12-02,Entregado
+NAV-0371,Matias,Rojas,1,Colombia,Bogota,Peluche,1,2026-11-22,En preparacion
+NAV-0372,Valeria,Benitez,16,Chile,Concepcion,Guitarra,1,2026-11-25,Listo para envio
+NAV-0373,Renata,Aguilar,9,Ecuador,Guayaquil,Bicicleta,1,2026-11-27,En preparacion
+NAV-0374,Julieta,Delgado,9,Colombia,Barranquilla,Muneca articulada,1,2026-11-02,En preparacion
+NAV-0375,Mariana,Salazar,8,Ecuador,Guayaquil,Kit de ciencia,1,2026-12-08,Listo para envio
+NAV-0376,Sofia,Molina,11,Colombia,Cali,Set de pintura,1,2026-12-09,Pendiente
+NAV-0377,Gabriela,Vega,13,Brasil,Sao Paulo,Mochila,1,2026-12-02,En preparacion
+NAV-0378,Diego,Ramirez,7,Argentina,Mendoza,Carro de juguete,1,2026-11-21,En preparacion
+NAV-0379,Nicolas,Fuentes,7,Chile,Valparaiso,Carro de juguete,2,2026-11-18,Enviado
+NAV-0380,Carla,Medina,15,Espana,Sevilla,Guitarra,1,2026-11-04,Listo para envio
+NAV-0381,Joaquin,Lopez,4,Argentina,Cordoba,Rompecabezas,1,2026-11-05,Pendiente
+NAV-0382,Victoria,Guerrero,12,Francia,Paris,Libro,1,2026-12-02,Pendiente
+NAV-0383,Mariana,Perez,2,Espana,Madrid,Libro de cuentos,1,2026-11-12,Enviado
+NAV-0384,Camila,Aguilar,16,Colombia,Medellin,Guitarra,2,2026-11-17,Listo para envio
+NAV-0385,Carla,Guerrero,8,Bolivia,Cochabamba,Rompecabezas,1,2026-12-11,En preparacion
+NAV-0386,Lucas,Herrera,17,Espana,Sevilla,Audifonos,1,2026-12-01,Pendiente
+NAV-0387,Alejandro,Rojas,2,Brasil,Brasilia,Triciclo,1,2026-11-06,Pendiente
+NAV-0388,Benjamin,Fuentes,11,Ecuador,Quito,Guitarra,1,2026-11-10,Enviado
+NAV-0389,Isabella,Castro,8,Uruguay,Montevideo,Carro de juguete,1,2026-11-03,Pendiente
+NAV-0390,Sara,Mendoza,2,Venezuela,Barquisimeto,Carro de juguete,1,2026-11-07,Listo para envio
+NAV-0391,Ana,Vargas,14,Bolivia,La Paz,Reloj inteligente,1,2026-12-11,En preparacion
+NAV-0392,Samuel,Romero,12,Ecuador,Quito,Set de Lego,1,2026-11-02,Listo para envio
+NAV-0393,Julieta,Moreno,11,Argentina,Cordoba,Bicicleta,1,2026-11-11,Enviado
+NAV-0394,Valentina,Flores,10,Espana,Madrid,Patines,1,2026-11-29,Pendiente
+NAV-0395,Antonella,Romero,16,Uruguay,Salto,Juego de mesa,1,2026-11-06,Listo para envio
+NAV-0396,Pablo,Ruiz,16,Francia,Marsella,Tableta,1,2026-11-24,Pendiente
+NAV-0397,Carla,Flores,4,Peru,Cusco,Libro de cuentos,1,2026-12-10,Pendiente
+NAV-0398,Valeria,Morales,2,Chile,Valparaiso,Sonajero,1,2026-12-03,Listo para envio
+NAV-0399,Alejandro,Mendoza,9,Colombia,Barranquilla,Patineta,1,2026-12-05,Pendiente
+NAV-0400,Alba,Romero,1,Bolivia,Cochabamba,Sonajero,3,2026-11-11,Listo para envio
+NAV-0401,Alejandro,Rios,7,Peru,Cusco,Balon de futbol,3,2026-11-21,En preparacion
+NAV-0402,Gabriela,Ramirez,9,Mexico,Monterrey,Patines,1,2026-11-12,Listo para envio
+NAV-0403,Clara,Gonzalez,1,Colombia,Medellin,Bloques de construccion,1,2026-11-14,En preparacion
+NAV-0404,Lia,Ortiz,6,Venezuela,Maracaibo,Libro de cuentos,1,2026-11-26,Listo para envio
+NAV-0405,Noa,Guerrero,11,Mexico,Guadalajara,Set de Lego,1,2026-11-11,En preparacion
+NAV-0406,David,Jimenez,17,Mexico,Monterrey,Audifonos,1,2026-11-06,Enviado
+NAV-0407,Matias,Flores,6,Peru,Cusco,Carro de juguete,1,2026-11-04,Listo para envio
+NAV-0408,Sofia,Mendoza,15,Bolivia,Santa Cruz,Patines,1,2026-11-21,Pendiente
+NAV-0409,Ivan,Vargas,6,Mexico,Monterrey,Bloques de construccion,1,2026-12-05,En preparacion
+NAV-0410,Emiliano,Pena,11,Brasil,Sao Paulo,Libro,1,2026-11-20,Pendiente
+NAV-0411,Lucia,Medina,12,Argentina,Cordoba,Patineta,1,2026-11-02,Listo para envio
+NAV-0412,Antonella,Jimenez,17,Argentina,Rosario,Balon de futbol,1,2026-11-14,Listo para envio
+NAV-0413,Antonella,Delgado,6,Ecuador,Quito,Muneca articulada,1,2026-11-26,En preparacion
+NAV-0414,Valentina,Aguilar,2,Argentina,Rosario,Pelota,1,2026-11-18,En preparacion
+NAV-0415,Gabriel,Torres,3,Uruguay,Salto,Carro de juguete,1,2026-11-09,Pendiente
+NAV-0416,Noa,Paredes,14,Chile,Santiago,Bicicleta,1,2026-11-07,Listo para envio
+NAV-0417,Alejandro,Benitez,13,Colombia,Bogota,Guitarra,1,2026-11-22,En preparacion
+NAV-0418,Sofia,Flores,2,Bolivia,La Paz,Pelota,2,2026-11-14,En preparacion
+NAV-0419,Samuel,Molina,4,Colombia,Cali,Bloques de construccion,1,2026-11-20,Listo para envio
+NAV-0420,Sebastian,Medina,11,Venezuela,Caracas,Guitarra,1,2026-11-29,Enviado
+NAV-0421,Ana,Vega,7,Mexico,Monterrey,Peluche,1,2026-12-08,Pendiente
+NAV-0422,Samuel,Cabrera,17,Argentina,Rosario,Libro,1,2026-11-16,Enviado
+NAV-0423,Mateo,Garcia,16,Ecuador,Manta,Dron de juguete,1,2026-11-01,En preparacion
+NAV-0424,Alba,Gonzalez,4,Mexico,Monterrey,Set de pintura,1,2026-11-16,Enviado
+NAV-0425,Emma,Martinez,5,Bolivia,Cochabamba,Pelota,2,2026-12-01,Pendiente
+NAV-0426,Camila,Cabrera,17,Mexico,Guadalajara,Camara instantanea,3,2026-11-26,En preparacion
+NAV-0427,Alba,Jimenez,15,Bolivia,Cochabamba,Dron de juguete,1,2026-11-04,En preparacion
+NAV-0428,Adrian,Martinez,16,Espana,Barcelona,Tableta,2,2026-11-11,En preparacion
+NAV-0429,Pablo,Benitez,1,Francia,Marsella,Libro de cuentos,1,2026-11-25,Pendiente
+NAV-0430,Matias,Salazar,12,Brasil,Brasilia,Guitarra,3,2026-12-01,Pendiente
+NAV-0431,Clara,Paredes,13,Bolivia,Santa Cruz,Reloj inteligente,1,2026-11-15,Pendiente
+NAV-0432,Ana,Perez,9,Argentina,Buenos Aires,Mochila,1,2026-11-14,Pendiente
+NAV-0433,Clara,Medina,8,Brasil,Salvador,Muneca,1,2026-11-24,En preparacion
+NAV-0434,Samuel,Ruiz,10,Argentina,Cordoba,Videojuego,1,2026-11-12,Entregado
+NAV-0435,Adrian,Rodriguez,10,Venezuela,Caracas,Set de Lego,1,2026-12-08,Enviado
+NAV-0436,Victoria,Molina,10,Colombia,Barranquilla,Guitarra,1,2026-12-13,Pendiente
+NAV-0437,Isabella,Rodriguez,6,Ecuador,Guayaquil,Mochila,1,2026-11-14,Pendiente
+NAV-0438,Mateo,Vargas,13,Peru,Lima,Camara instantanea,1,2026-11-20,Enviado
+NAV-0439,Antonella,Rios,13,Colombia,Cali,Tableta,1,2026-11-23,En preparacion
+NAV-0440,Alba,Vargas,7,Venezuela,Maracaibo,Libro,1,2026-11-12,En preparacion
+NAV-0441,Julieta,Medina,14,Argentina,Mendoza,Set de pintura,1,2026-11-07,Enviado
+NAV-0442,David,Gonzalez,11,Argentina,Cordoba,Guitarra,1,2026-11-20,Pendiente
+NAV-0443,Isabella,Silva,13,Peru,Arequipa,Juego de mesa,2,2026-12-09,Listo para envio
+NAV-0444,Andres,Medina,17,Brasil,Brasilia,Mochila,1,2026-12-04,Pendiente
+NAV-0445,Camila,Rojas,5,Chile,Concepcion,Muneca,3,2026-12-05,En preparacion
+NAV-0446,Daniel,Benitez,8,Bolivia,La Paz,Patines,1,2026-12-13,Pendiente
+NAV-0447,Leonardo,Vargas,12,Peru,Arequipa,Muneca articulada,1,2026-11-16,Enviado
+NAV-0448,Ana,Jimenez,14,Mexico,Puebla,Bicicleta,1,2026-12-12,En preparacion
+NAV-0449,Elena,Martinez,9,Peru,Cusco,Patines,1,2026-12-04,Pendiente
+NAV-0450,Santiago,Fuentes,3,Venezuela,Caracas,Rompecabezas,3,2026-11-26,Enviado
+NAV-0451,Pablo,Paredes,8,Bolivia,La Paz,Muneca articulada,1,2026-11-09,Pendiente
+NAV-0452,Gabriel,Mendoza,10,Peru,Arequipa,Muneca articulada,1,2026-11-17,En preparacion
+NAV-0453,Martina,Garcia,12,Brasil,Salvador,Audifonos,2,2026-11-13,Listo para envio
+NAV-0454,Carla,Sanchez,15,Argentina,Mendoza,Libro,1,2026-12-10,Enviado
+NAV-0455,Ana,Vargas,8,Peru,Cusco,Patines,1,2026-11-21,En preparacion
+NAV-0456,Leonardo,Suarez,7,Argentina,Rosario,Plastilina,1,2026-11-20,En preparacion
+NAV-0457,Martina,Pena,6,Venezuela,Barquisimeto,Bicicleta,2,2026-12-01,Enviado
+NAV-0458,Antonella,Suarez,8,Mexico,Guadalajara,Set de pintura,1,2026-11-01,Enviado
+NAV-0459,Adrian,Silva,6,Peru,Lima,Pelota,1,2026-12-09,Pendiente
+NAV-0460,Alejandro,Jimenez,16,Chile,Valparaiso,Balon de futbol,1,2026-11-04,Listo para envio
+NAV-0461,Mateo,Vargas,10,Peru,Trujillo,Set de pintura,1,2026-11-24,Pendiente
+NAV-0462,Bruno,Ramirez,16,Mexico,Puebla,Guitarra,1,2026-11-02,En preparacion
+NAV-0463,Pablo,Moreno,2,Bolivia,La Paz,Sonajero,1,2026-12-05,Listo para envio
+NAV-0464,Julieta,Vargas,10,Bolivia,Santa Cruz,Videojuego,1,2026-11-03,Enviado
+NAV-0465,Santiago,Guerrero,10,Ecuador,Manta,Videojuego,1,2026-11-09,Entregado
+NAV-0466,Noa,Medina,9,Ecuador,Manta,Muneca articulada,1,2026-11-01,Listo para envio
+NAV-0467,Adrian,Medina,8,Francia,Marsella,Juego de mesa,1,2026-12-06,Enviado
+NAV-0468,Felipe,Salazar,3,Ecuador,Guayaquil,Pelota,1,2026-11-05,Pendiente
+NAV-0469,Santiago,Castro,16,Ecuador,Manta,Patineta,2,2026-11-10,En preparacion
+NAV-0470,Matias,Paredes,10,Uruguay,Punta del Este,Set de Lego,1,2026-11-02,Enviado
+NAV-0471,Emiliano,Vega,7,Ecuador,Quito,Set de Lego,1,2026-11-30,Listo para envio
+NAV-0472,Andres,Pena,12,Brasil,Salvador,Guitarra,1,2026-12-05,Pendiente
+NAV-0473,Mariana,Lopez,11,Bolivia,La Paz,Juego de mesa,1,2026-11-18,En preparacion
+NAV-0474,Emma,Cruz,17,Mexico,Guadalajara,Libro,1,2026-11-09,Listo para envio
+NAV-0475,Lia,Ruiz,10,Colombia,Barranquilla,Muneca articulada,1,2026-11-12,Pendiente
+NAV-0476,Martina,Delgado,15,Chile,Valparaiso,Guitarra,1,2026-11-24,Enviado
+NAV-0477,David,Mendoza,8,Francia,Paris,Set de pintura,1,2026-11-09,En preparacion
+NAV-0478,Hugo,Ortiz,10,Ecuador,Guayaquil,Libro,1,2026-12-11,Listo para envio
+NAV-0479,Valentina,Vargas,16,Argentina,Mendoza,Balon de futbol,2,2026-11-05,Listo para envio
+NAV-0480,Mateo,Perez,11,Ecuador,Manta,Muneca articulada,1,2026-11-20,Enviado
+NAV-0481,Joaquin,Navarro,4,Venezuela,Barquisimeto,Plastilina,1,2026-11-03,Pendiente
+NAV-0482,Felipe,Jimenez,3,Argentina,Cordoba,Carro de juguete,1,2026-11-10,Pendiente
+NAV-0483,Isabella,Rios,14,Uruguay,Punta del Este,Libro,3,2026-11-30,Entregado
+NAV-0484,Elena,Suarez,2,Venezuela,Maracaibo,Libro de cuentos,1,2026-12-05,Pendiente
+NAV-0485,Bruno,Moreno,5,Chile,Santiago,Pelota,1,2026-12-08,Entregado
+NAV-0486,Sara,Torres,12,Chile,Santiago,Kit de ciencia,2,2026-11-28,Pendiente
+NAV-0487,Alba,Sanchez,11,Argentina,Rosario,Patineta,1,2026-11-07,En preparacion
+NAV-0488,Gabriel,Torres,12,Brasil,Brasilia,Guitarra,2,2026-12-09,Enviado
+NAV-0489,Ivan,Paredes,13,Argentina,Mendoza,Patines,2,2026-11-23,En preparacion
+NAV-0490,Felipe,Aguilar,4,Brasil,Brasilia,Bloques de construccion,1,2026-11-12,En preparacion
+NAV-0491,Tomas,Benitez,16,Francia,Lyon,Reloj inteligente,1,2026-11-27,Enviado
+NAV-0492,Lia,Morales,12,Colombia,Cali,Tableta,1,2026-11-20,En preparacion
+NAV-0493,Leonardo,Cruz,16,Peru,Arequipa,Patineta,1,2026-11-13,Entregado
+NAV-0494,Gabriela,Castro,12,Brasil,Sao Paulo,Patineta,1,2026-11-23,En preparacion
+NAV-0495,Martina,Sanchez,11,Bolivia,La Paz,Set de pintura,1,2026-12-02,Enviado
+NAV-0496,Elena,Moreno,16,Bolivia,Santa Cruz,Audifonos,1,2026-11-24,Enviado
+NAV-0497,Bruno,Flores,12,Argentina,Cordoba,Reloj inteligente,1,2026-11-23,Pendiente
+NAV-0498,Matias,Lopez,14,Venezuela,Barquisimeto,Guitarra,1,2026-12-12,Listo para envio
+NAV-0499,Matias,Delgado,16,Ecuador,Guayaquil,Balon de futbol,2,2026-12-08,Pendiente
+NAV-0500,Alejandro,Gonzalez,7,Venezuela,Maracaibo,Set de pintura,1,2026-12-05,Listo para envio
+NAV-0501,Bruno,Cabrera,15,Argentina,Rosario,Libro,1,2026-11-02,Pendiente
+NAV-0502,Diego,Pena,2,Colombia,Barranquilla,Carro de juguete,1,2026-12-09,Enviado
+NAV-0503,Felipe,Lopez,3,Venezuela,Barquisimeto,Bloques de construccion,3,2026-11-12,Listo para envio
+NAV-0504,Lucia,Lopez,15,Uruguay,Punta del Este,Reloj inteligente,1,2026-11-07,En preparacion
+NAV-0505,Paula,Cruz,4,Mexico,Ciudad de Mexico,Peluche,1,2026-11-27,En preparacion
+NAV-0506,Isabella,Torres,12,Bolivia,La Paz,Videojuego,3,2026-11-28,Pendiente
+NAV-0507,Victoria,Ortiz,6,Venezuela,Maracaibo,Plastilina,1,2026-11-12,En preparacion
+NAV-0508,Diego,Rodriguez,15,Peru,Arequipa,Bicicleta,1,2026-11-22,Listo para envio
+NAV-0509,Emiliano,Ortiz,16,Ecuador,Guayaquil,Reloj inteligente,1,2026-11-02,Enviado
+NAV-0510,David,Romero,15,Chile,Concepcion,Camara instantanea,1,2026-12-06,Listo para envio
+NAV-0511,Lucia,Pena,11,Francia,Toulouse,Juego de mesa,1,2026-11-06,Pendiente
+NAV-0512,Renata,Rodriguez,5,Colombia,Bogota,Set de pintura,1,2026-11-01,En preparacion
+NAV-0513,Renata,Delgado,10,Brasil,Salvador,Guitarra,1,2026-11-24,Listo para envio
+NAV-0514,Emma,Cabrera,9,Venezuela,Maracaibo,Videojuego,1,2026-11-02,Pendiente
+NAV-0515,Adrian,Mendoza,12,Francia,Paris,Videojuego,1,2026-11-04,En preparacion
+NAV-0516,Antonella,Sanchez,7,Argentina,Rosario,Muneca articulada,1,2026-12-09,En preparacion
+NAV-0517,David,Rojas,4,Brasil,Sao Paulo,Bloques de construccion,1,2026-11-21,Listo para envio
+NAV-0518,Gabriel,Ramirez,15,Peru,Cusco,Balon de futbol,1,2026-11-27,Enviado
+NAV-0519,Daniela,Castro,13,Francia,Toulouse,Libro,1,2026-12-06,Listo para envio
+NAV-0520,Ana,Sanchez,14,Francia,Paris,Patines,1,2026-11-11,Pendiente
+NAV-0521,Sara,Rios,17,Colombia,Bogota,Audifonos,1,2026-12-09,Pendiente
+NAV-0522,Hugo,Cabrera,16,Peru,Arequipa,Libro,1,2026-11-28,Listo para envio
+NAV-0523,Noa,Guerrero,16,Mexico,Monterrey,Audifonos,1,2026-11-17,Enviado
+NAV-0524,Camila,Silva,6,Francia,Lyon,Mochila,1,2026-11-28,Pendiente
+NAV-0525,Diego,Navarro,9,Colombia,Bogota,Muneca,1,2026-11-04,Entregado
+NAV-0526,Tomas,Cabrera,10,Mexico,Guadalajara,Muneca articulada,1,2026-11-09,Enviado
+NAV-0527,Santiago,Lopez,1,Chile,Concepcion,Peluche,2,2026-11-10,En preparacion
+NAV-0528,Antonella,Molina,12,Ecuador,Quito,Rompecabezas,1,2026-12-06,Enviado
+NAV-0529,Leonardo,Salazar,5,Chile,Valparaiso,Peluche,1,2026-11-08,En preparacion
+NAV-0530,Renata,Herrera,4,Brasil,Brasilia,Libro de cuentos,1,2026-11-16,En preparacion
+NAV-0531,Renata,Pena,4,Chile,Concepcion,Peluche,1,2026-11-04,Listo para envio
+NAV-0532,Mariana,Sanchez,16,Mexico,Ciudad de Mexico,Audifonos,1,2026-11-29,Pendiente
+NAV-0533,Laura,Delgado,14,Espana,Barcelona,Guitarra,1,2026-11-24,Enviado
+NAV-0534,Sara,Vega,2,Espana,Valencia,Sonajero,1,2026-11-06,Listo para envio
+NAV-0535,Gabriel,Morales,11,Francia,Paris,Guitarra,3,2026-11-24,Listo para envio
+NAV-0536,Camila,Cabrera,12,Bolivia,La Paz,Balon de futbol,2,2026-12-09,Listo para envio
+NAV-0537,Ivan,Morales,9,Espana,Barcelona,Patineta,1,2026-12-02,Listo para envio
+NAV-0538,Felipe,Garcia,12,Peru,Trujillo,Juego de mesa,1,2026-12-01,Enviado
+NAV-0539,Samuel,Ramirez,5,Chile,Santiago,Rompecabezas,1,2026-11-03,Listo para envio
+NAV-0540,Daniela,Ruiz,11,Mexico,Puebla,Libro,1,2026-11-05,Pendiente
+NAV-0541,Nicolas,Molina,4,Bolivia,Cochabamba,Bloques de construccion,1,2026-11-25,Listo para envio
+NAV-0542,Tomas,Jimenez,1,Francia,Lyon,Sonajero,1,2026-11-01,Pendiente
+NAV-0543,Ana,Castro,17,Ecuador,Quito,Tableta,1,2026-11-09,Pendiente
+NAV-0544,Ivan,Aguilar,8,Colombia,Bogota,Patineta,1,2026-11-18,En preparacion
+NAV-0545,Andres,Aguilar,9,Ecuador,Cuenca,Rompecabezas,1,2026-11-02,Entregado
+NAV-0546,Emma,Rodriguez,6,Venezuela,Barquisimeto,Set de pintura,1,2026-12-08,Enviado
+NAV-0547,Adrian,Acosta,6,Venezuela,Barquisimeto,Rompecabezas,3,2026-12-09,Enviado
+NAV-0548,Lia,Suarez,17,Venezuela,Maracaibo,Audifonos,1,2026-11-19,Enviado
+NAV-0549,Ivan,Martinez,2,Espana,Sevilla,Peluche,1,2026-11-30,Pendiente
+NAV-0550,David,Fuentes,5,Chile,Santiago,Muneca articulada,1,2026-12-09,En preparacion
+NAV-0551,Daniela,Moreno,5,Brasil,Sao Paulo,Triciclo,1,2026-11-10,Entregado
+NAV-0552,Lia,Perez,11,Venezuela,Barquisimeto,Kit de ciencia,2,2026-11-22,En preparacion
+NAV-0553,Samuel,Martinez,7,Bolivia,Cochabamba,Muneca articulada,2,2026-11-16,En preparacion
+NAV-0554,Martina,Herrera,16,Colombia,Medellin,Bicicleta,1,2026-12-02,Listo para envio
+NAV-0555,Renata,Mendoza,4,Colombia,Cali,Triciclo,1,2026-11-28,Listo para envio
+NAV-0556,Thiago,Ortiz,14,Ecuador,Guayaquil,Set de Lego,1,2026-12-05,Pendiente
+NAV-0557,Hugo,Benitez,1,Argentina,Cordoba,Peluche,1,2026-12-04,En preparacion
+NAV-0558,Alejandro,Guerrero,5,Francia,Paris,Muneca articulada,1,2026-11-17,Pendiente
+NAV-0559,Benjamin,Fuentes,16,Venezuela,Maracaibo,Reloj inteligente,1,2026-11-23,En preparacion
+NAV-0560,Gabriel,Benitez,13,Francia,Marsella,Guitarra,1,2026-11-22,En preparacion
+NAV-0561,Tomas,Martinez,2,Venezuela,Maracaibo,Libro de cuentos,1,2026-12-13,Enviado
+NAV-0562,Adrian,Salazar,4,Venezuela,Barquisimeto,Peluche,1,2026-12-03,Pendiente
+NAV-0563,Isabella,Gonzalez,16,Chile,Valparaiso,Mochila,1,2026-11-27,Listo para envio
+NAV-0564,Camila,Delgado,2,Brasil,Rio de Janeiro,Bloques de construccion,1,2026-11-03,Entregado
+NAV-0565,Joaquin,Mendoza,9,Ecuador,Cuenca,Set de pintura,1,2026-11-22,Listo para envio
+NAV-0566,Bruno,Pena,10,Colombia,Cali,Libro,1,2026-11-22,Pendiente
+NAV-0567,Emma,Herrera,9,Uruguay,Montevideo,Balon de futbol,1,2026-12-11,Pendiente
+NAV-0568,Leonardo,Castro,7,Bolivia,La Paz,Rompecabezas,1,2026-11-26,Pendiente
+NAV-0569,Thiago,Paredes,15,Brasil,Rio de Janeiro,Videojuego,1,2026-11-08,Pendiente
+NAV-0570,Adrian,Molina,4,Peru,Arequipa,Muneca,1,2026-11-03,En preparacion
+NAV-0571,Hugo,Mendoza,14,Brasil,Brasilia,Audifonos,1,2026-11-17,Listo para envio
+NAV-0572,Leonardo,Vega,4,Brasil,Sao Paulo,Bicicleta,1,2026-12-06,Listo para envio
+NAV-0573,Antonella,Cruz,7,Francia,Lyon,Patines,1,2026-11-09,En preparacion
+NAV-0574,Mariana,Rodriguez,9,Venezuela,Maracaibo,Videojuego,1,2026-11-03,En preparacion
+NAV-0575,Emma,Acosta,3,Colombia,Medellin,Libro de cuentos,1,2026-11-08,En preparacion
+NAV-0576,Gabriela,Sanchez,10,Bolivia,La Paz,Rompecabezas,1,2026-12-11,Listo para envio
+NAV-0577,Bruno,Jimenez,14,Colombia,Cali,Audifonos,1,2026-11-30,En preparacion
+NAV-0578,Martina,Herrera,3,Brasil,Rio de Janeiro,Muneca,1,2026-11-19,Listo para envio
+NAV-0579,Alejandro,Paredes,16,Argentina,Mendoza,Libro,1,2026-12-12,En preparacion
+NAV-0580,Thiago,Cruz,9,Espana,Barcelona,Bicicleta,1,2026-12-13,Pendiente
+NAV-0581,Joaquin,Martinez,10,Mexico,Monterrey,Mochila,1,2026-12-03,En preparacion
+NAV-0582,Matias,Perez,14,Colombia,Cali,Guitarra,1,2026-11-28,Pendiente
+NAV-0583,Lia,Cruz,12,Argentina,Cordoba,Set de pintura,1,2026-12-12,Listo para envio
+NAV-0584,Elena,Martinez,4,Peru,Arequipa,Pelota,1,2026-12-10,Listo para envio
+NAV-0585,Valentina,Flores,2,Venezuela,Maracaibo,Peluche,1,2026-11-16,Listo para envio
+NAV-0586,Alejandro,Martinez,10,Chile,Concepcion,Mochila,1,2026-12-03,Enviado
+NAV-0587,Thiago,Fuentes,11,Espana,Valencia,Patines,1,2026-11-02,Enviado
+NAV-0588,Felipe,Paredes,6,Colombia,Cali,Libro de cuentos,1,2026-11-28,En preparacion
+NAV-0589,Tomas,Delgado,8,Venezuela,Maracaibo,Patines,1,2026-11-19,Listo para envio
+NAV-0590,Martina,Navarro,13,Argentina,Rosario,Set de pintura,1,2026-12-03,En preparacion
+NAV-0591,Bruno,Delgado,14,Uruguay,Montevideo,Juego de mesa,1,2026-12-02,En preparacion
+NAV-0592,Samuel,Paredes,8,Peru,Cusco,Carro de juguete,1,2026-11-23,Pendiente
+NAV-0593,Lucas,Medina,8,Colombia,Barranquilla,Bicicleta,1,2026-11-06,En preparacion
+NAV-0594,Antonella,Perez,3,Mexico,Monterrey,Bloques de construccion,1,2026-12-12,En preparacion
+NAV-0595,Adrian,Gonzalez,17,Venezuela,Caracas,Mochila,1,2026-12-07,Pendiente
+NAV-0596,Daniel,Silva,9,Colombia,Bogota,Balon de futbol,1,2026-11-19,En preparacion
+NAV-0597,Valentina,Martinez,1,Brasil,Salvador,Peluche,1,2026-12-07,Listo para envio
+NAV-0598,Mateo,Fuentes,8,Brasil,Brasilia,Balon de futbol,1,2026-11-21,En preparacion
+NAV-0599,Clara,Rojas,5,Brasil,Brasilia,Triciclo,3,2026-11-21,Listo para envio
+NAV-0600,Bruno,Rios,11,Argentina,Cordoba,Reloj inteligente,1,2026-11-23,Listo para envio
+NAV-0601,Clara,Silva,7,Brasil,Brasilia,Carro de juguete,2,2026-11-21,Enviado
+NAV-0602,Alba,Morales,16,Argentina,Cordoba,Juego de mesa,1,2026-11-26,Pendiente
+NAV-0603,Samuel,Ramirez,16,Colombia,Bogota,Bicicleta,1,2026-11-23,En preparacion
+NAV-0604,Valeria,Mendoza,6,Francia,Lyon,Muneca,1,2026-12-04,Pendiente
+NAV-0605,Clara,Ruiz,15,Colombia,Cali,Camara instantanea,1,2026-11-25,Pendiente
+NAV-0606,Benjamin,Silva,2,Uruguay,Punta del Este,Triciclo,1,2026-12-11,Listo para envio
+NAV-0607,Matias,Rios,4,Espana,Sevilla,Pelota,1,2026-11-09,Pendiente
+NAV-0608,Daniel,Castro,2,Ecuador,Manta,Bloques de construccion,1,2026-11-20,Pendiente
+NAV-0609,Samuel,Navarro,10,Colombia,Cali,Patines,1,2026-11-17,Listo para envio
+NAV-0610,Mariana,Salazar,7,Peru,Arequipa,Set de pintura,1,2026-12-05,En preparacion
+NAV-0611,Adrian,Sanchez,11,Colombia,Medellin,Patines,1,2026-11-04,Listo para envio
+NAV-0612,Bruno,Fuentes,9,Bolivia,Cochabamba,Dron de juguete,1,2026-11-02,Entregado
+NAV-0613,Gabriel,Molina,12,Francia,Toulouse,Patineta,1,2026-11-01,Pendiente
+NAV-0614,Pablo,Gonzalez,7,Argentina,Buenos Aires,Mochila,1,2026-11-24,En preparacion
+NAV-0615,Santiago,Rodriguez,1,Colombia,Barranquilla,Peluche,1,2026-12-10,En preparacion
+NAV-0616,Sebastian,Castro,15,Mexico,Monterrey,Juego de mesa,1,2026-11-11,Pendiente
+NAV-0617,Mariana,Rodriguez,8,Francia,Toulouse,Patines,1,2026-12-01,En preparacion
+NAV-0618,Clara,Gonzalez,3,Chile,Concepcion,Triciclo,1,2026-11-04,En preparacion
+NAV-0619,Daniel,Molina,10,Uruguay,Punta del Este,Audifonos,1,2026-11-21,Enviado
+NAV-0620,Lucas,Medina,2,Espana,Madrid,Sonajero,1,2026-11-06,Enviado
+NAV-0621,Camila,Ramirez,16,Peru,Trujillo,Mochila,1,2026-11-13,En preparacion
+NAV-0622,Adrian,Herrera,9,Bolivia,Cochabamba,Plastilina,2,2026-12-13,Entregado
+NAV-0623,Paula,Suarez,7,Espana,Valencia,Set de Lego,2,2026-11-25,Enviado
+NAV-0624,Samuel,Morales,12,Chile,Valparaiso,Balon de futbol,1,2026-11-07,Listo para envio
+NAV-0625,Diego,Rios,7,Ecuador,Quito,Patineta,1,2026-12-01,Pendiente
+NAV-0626,Isabella,Moreno,1,Ecuador,Quito,Pelota,1,2026-11-06,En preparacion
+NAV-0627,Emiliano,Delgado,16,Chile,Concepcion,Balon de futbol,1,2026-11-23,Pendiente
+NAV-0628,Emiliano,Garcia,17,Espana,Valencia,Bicicleta,1,2026-11-07,Listo para envio
+NAV-0629,Ana,Herrera,10,Uruguay,Salto,Muneca,1,2026-11-24,Pendiente
+NAV-0630,Paula,Castro,6,Venezuela,Maracaibo,Patines,1,2026-11-17,En preparacion
+NAV-0631,Santiago,Garcia,2,Colombia,Cali,Triciclo,1,2026-12-08,Enviado
+NAV-0632,Bruno,Mendoza,11,Uruguay,Punta del Este,Balon de futbol,1,2026-11-22,En preparacion
+NAV-0633,Tomas,Benitez,3,Bolivia,Santa Cruz,Peluche,1,2026-11-04,Pendiente
+NAV-0634,Carla,Cruz,9,Mexico,Puebla,Balon de futbol,1,2026-11-16,Pendiente
+NAV-0635,Gabriela,Aguilar,6,Uruguay,Montevideo,Rompecabezas,1,2026-11-01,Enviado
+NAV-0636,Sara,Ruiz,7,Espana,Madrid,Plastilina,1,2026-11-29,Entregado
+NAV-0637,Laura,Vega,8,Chile,Santiago,Libro,1,2026-11-28,Listo para envio
+NAV-0638,Sebastian,Guerrero,6,Argentina,Mendoza,Peluche,1,2026-11-06,Enviado
+NAV-0639,Joaquin,Cruz,1,Ecuador,Quito,Peluche,1,2026-11-24,Listo para envio
+NAV-0640,Benjamin,Cabrera,6,Peru,Trujillo,Muneca,1,2026-11-27,Listo para envio
+NAV-0641,Andres,Rojas,12,Colombia,Bogota,Balon de futbol,2,2026-12-06,Listo para envio
+NAV-0642,Samuel,Medina,11,Argentina,Rosario,Rompecabezas,1,2026-11-05,Entregado
+NAV-0643,Clara,Ortiz,10,Argentina,Buenos Aires,Libro,1,2026-11-02,En preparacion
+NAV-0644,Camila,Torres,1,Chile,Santiago,Libro de cuentos,2,2026-11-16,Listo para envio
+NAV-0645,Camila,Rios,10,Peru,Arequipa,Patineta,1,2026-11-06,Pendiente
+NAV-0646,Emiliano,Navarro,1,Peru,Cusco,Bloques de construccion,1,2026-11-12,Pendiente
+NAV-0647,Valentina,Paredes,17,Francia,Toulouse,Audifonos,2,2026-11-06,Listo para envio
+NAV-0648,Lucia,Pena,3,Ecuador,Guayaquil,Pelota,1,2026-11-15,Entregado
+NAV-0649,Clara,Morales,1,Colombia,Bogota,Pelota,1,2026-11-30,Listo para envio
+NAV-0650,Emma,Lopez,8,Mexico,Guadalajara,Libro,1,2026-11-09,Listo para envio
+NAV-0651,Thiago,Aguilar,12,Mexico,Puebla,Dron de juguete,1,2026-12-13,Pendiente
+NAV-0652,David,Salazar,13,Espana,Sevilla,Balon de futbol,1,2026-11-24,En preparacion
+NAV-0653,Gabriel,Rojas,1,Argentina,Cordoba,Pelota,1,2026-11-25,Pendiente
+NAV-0654,Joaquin,Sanchez,11,Ecuador,Cuenca,Rompecabezas,1,2026-11-13,Pendiente
+NAV-0655,Santiago,Ruiz,16,Brasil,Brasilia,Mochila,1,2026-11-09,Listo para envio
+NAV-0656,Joaquin,Fuentes,4,Peru,Arequipa,Set de pintura,1,2026-11-25,En preparacion
+NAV-0657,Andres,Campos,7,Brasil,Salvador,Muneca,1,2026-11-16,En preparacion
+NAV-0658,Matias,Navarro,8,Mexico,Ciudad de Mexico,Rompecabezas,1,2026-11-09,En preparacion
+NAV-0659,Valeria,Vargas,16,Ecuador,Manta,Reloj inteligente,1,2026-11-16,Pendiente
+NAV-0660,Bruno,Salazar,11,Uruguay,Punta del Este,Patines,1,2026-11-07,Listo para envio
+NAV-0661,Antonella,Flores,15,Mexico,Monterrey,Patineta,1,2026-12-11,Pendiente
+NAV-0662,David,Torres,2,Venezuela,Caracas,Libro de cuentos,1,2026-12-09,Pendiente
+NAV-0663,Sofia,Guerrero,2,Mexico,Guadalajara,Sonajero,1,2026-12-09,Pendiente
+NAV-0664,Paula,Cabrera,11,Francia,Toulouse,Muneca articulada,1,2026-12-03,En preparacion
+NAV-0665,Sara,Vega,15,Argentina,Buenos Aires,Bicicleta,3,2026-11-04,Enviado
+NAV-0666,Thiago,Morales,2,Chile,Santiago,Triciclo,1,2026-11-29,En preparacion
+NAV-0667,Alba,Vega,8,Colombia,Cali,Libro de cuentos,3,2026-11-30,Pendiente
+NAV-0668,Nicolas,Rodriguez,9,Venezuela,Barquisimeto,Carro de juguete,2,2026-11-16,En preparacion
+NAV-0669,Camila,Rojas,17,Brasil,Sao Paulo,Juego de mesa,1,2026-11-13,Enviado
+NAV-0670,Isabella,Rodriguez,17,Peru,Arequipa,Videojuego,1,2026-11-05,En preparacion
+NAV-0671,Sofia,Cruz,5,Peru,Lima,Rompecabezas,1,2026-11-25,Listo para envio
+NAV-0672,Joaquin,Medina,5,Ecuador,Quito,Set de pintura,2,2026-11-28,Pendiente
+NAV-0673,Antonella,Herrera,9,Ecuador,Cuenca,Patines,1,2026-11-13,En preparacion
+NAV-0674,Matias,Perez,14,Bolivia,Cochabamba,Rompecabezas,1,2026-11-16,Enviado
+NAV-0675,Felipe,Guerrero,1,Uruguay,Salto,Bloques de construccion,1,2026-11-29,En preparacion
+NAV-0676,Antonella,Salazar,10,Uruguay,Montevideo,Rompecabezas,2,2026-12-09,Listo para envio
+NAV-0677,Martina,Torres,11,Brasil,Brasilia,Patineta,2,2026-12-07,En preparacion
+NAV-0678,Emma,Ruiz,4,Bolivia,Santa Cruz,Bloques de construccion,1,2026-11-23,En preparacion
+NAV-0679,Thiago,Molina,13,Ecuador,Cuenca,Camara instantanea,1,2026-11-12,Pendiente
+NAV-0680,Emiliano,Ortiz,2,Colombia,Medellin,Bloques de construccion,1,2026-11-19,En preparacion
+NAV-0681,Renata,Herrera,10,Colombia,Bogota,Dron de juguete,2,2026-12-11,Pendiente
+NAV-0682,Isabella,Martinez,3,Peru,Trujillo,Pelota,3,2026-11-11,En preparacion
+NAV-0683,Gabriel,Aguilar,8,Brasil,Salvador,Muneca,1,2026-12-09,En preparacion
+NAV-0684,Diego,Suarez,14,Venezuela,Maracaibo,Patineta,1,2026-11-26,Pendiente
+NAV-0685,Emma,Moreno,4,Mexico,Puebla,Libro de cuentos,1,2026-11-29,En preparacion
+NAV-0686,Ivan,Martinez,7,Bolivia,Santa Cruz,Set de pintura,1,2026-11-27,En preparacion
+NAV-0687,Valeria,Ortiz,5,Venezuela,Maracaibo,Muneca,1,2026-11-24,Enviado
+NAV-0688,Martina,Castro,3,Bolivia,Santa Cruz,Carro de juguete,1,2026-12-13,En preparacion
+NAV-0689,Felipe,Cabrera,2,Brasil,Salvador,Bloques de construccion,1,2026-11-15,Listo para envio
+NAV-0690,Lia,Cabrera,14,Bolivia,Cochabamba,Libro,2,2026-11-03,Pendiente
+NAV-0691,Andres,Aguilar,16,Ecuador,Cuenca,Libro,2,2026-11-08,Listo para envio
+NAV-0692,Sofia,Guerrero,17,Mexico,Ciudad de Mexico,Dron de juguete,1,2026-12-13,Pendiente
+NAV-0693,Emma,Sanchez,16,Bolivia,Santa Cruz,Camara instantanea,1,2026-11-30,Pendiente
+NAV-0694,Adrian,Delgado,6,Francia,Paris,Bicicleta,2,2026-12-12,En preparacion
+NAV-0695,Paula,Torres,17,Brasil,Salvador,Dron de juguete,3,2026-11-23,Pendiente
+NAV-0696,Tomas,Ramirez,1,Mexico,Monterrey,Pelota,1,2026-12-08,En preparacion
+NAV-0697,Lucia,Perez,11,Argentina,Rosario,Patines,1,2026-11-28,Listo para envio
+NAV-0698,Camila,Rodriguez,17,Mexico,Monterrey,Camara instantanea,1,2026-12-09,Enviado
+NAV-0699,Martina,Romero,15,Brasil,Rio de Janeiro,Libro,1,2026-11-19,Pendiente
+NAV-0700,Matias,Garcia,12,Mexico,Guadalajara,Videojuego,1,2026-11-19,Enviado
+NAV-0701,Emiliano,Morales,4,Peru,Lima,Plastilina,3,2026-11-13,En preparacion
+NAV-0702,Isabella,Navarro,11,Francia,Toulouse,Guitarra,1,2026-11-26,Pendiente
+NAV-0703,Lucia,Morales,6,Argentina,Buenos Aires,Patines,1,2026-11-01,Listo para envio
+NAV-0704,Samuel,Cruz,17,Francia,Paris,Camara instantanea,1,2026-11-30,Listo para envio
+NAV-0705,Sofia,Paredes,7,Colombia,Cali,Patineta,1,2026-11-21,Pendiente
+NAV-0706,Mateo,Vega,14,Peru,Cusco,Dron de juguete,1,2026-11-07,Listo para envio
+NAV-0707,Lia,Acosta,7,Brasil,Rio de Janeiro,Plastilina,1,2026-11-07,Listo para envio
+NAV-0708,Mariana,Vargas,1,Bolivia,Cochabamba,Libro de cuentos,1,2026-11-23,Pendiente
+NAV-0709,Andres,Morales,14,Bolivia,Santa Cruz,Juego de mesa,1,2026-11-14,Pendiente
+NAV-0710,Valentina,Paredes,5,Brasil,Salvador,Peluche,1,2026-12-01,Enviado
+NAV-0711,Benjamin,Perez,5,Bolivia,Santa Cruz,Muneca articulada,1,2026-11-23,Pendiente
+NAV-0712,Sebastian,Acosta,12,Peru,Cusco,Libro,1,2026-11-22,Enviado
+NAV-0713,Daniel,Campos,11,Chile,Santiago,Reloj inteligente,1,2026-11-05,Enviado
+NAV-0714,Noa,Ruiz,3,Uruguay,Montevideo,Plastilina,1,2026-11-21,Entregado
+NAV-0715,Tomas,Morales,12,Venezuela,Barquisimeto,Tableta,1,2026-12-09,Pendiente
+NAV-0716,Valentina,Guerrero,10,Ecuador,Guayaquil,Audifonos,1,2026-11-28,Listo para envio
+NAV-0717,Alejandro,Herrera,6,Ecuador,Cuenca,Juego de mesa,1,2026-11-23,Pendiente
+NAV-0718,Laura,Rios,8,Chile,Santiago,Balon de futbol,2,2026-12-09,Listo para envio
+NAV-0719,Nicolas,Cabrera,8,Chile,Valparaiso,Kit de ciencia,1,2026-11-15,Enviado
+NAV-0720,Emma,Medina,12,Venezuela,Barquisimeto,Balon de futbol,1,2026-11-18,En preparacion
+NAV-0721,Benjamin,Salazar,12,Espana,Sevilla,Set de Lego,1,2026-12-07,Listo para envio
+NAV-0722,Victoria,Campos,1,Ecuador,Guayaquil,Libro de cuentos,1,2026-11-22,Enviado
+NAV-0723,Gabriela,Aguilar,4,Ecuador,Manta,Plastilina,1,2026-11-09,Pendiente
+NAV-0724,Daniela,Molina,15,Ecuador,Cuenca,Libro,1,2026-11-27,Listo para envio
+NAV-0725,Noa,Navarro,9,Espana,Barcelona,Carro de juguete,1,2026-12-12,Listo para envio
+NAV-0726,Santiago,Martinez,3,Francia,Paris,Carro de juguete,1,2026-11-13,Pendiente
+NAV-0727,Leonardo,Benitez,5,Francia,Marsella,Libro de cuentos,1,2026-11-14,Pendiente
+NAV-0728,Sara,Perez,17,Venezuela,Caracas,Balon de futbol,1,2026-11-30,Listo para envio
+NAV-0729,Leonardo,Romero,4,Bolivia,Santa Cruz,Carro de juguete,1,2026-11-28,Listo para envio
+NAV-0730,Sebastian,Vargas,8,Chile,Santiago,Patines,1,2026-11-24,Entregado
+NAV-0731,Emiliano,Ortiz,8,Francia,Paris,Patineta,1,2026-11-12,Enviado
+NAV-0732,Alba,Morales,6,Peru,Arequipa,Libro de cuentos,1,2026-12-10,Enviado
+NAV-0733,Elena,Torres,6,Peru,Arequipa,Pelota,1,2026-11-28,En preparacion
+NAV-0734,Adrian,Benitez,3,Francia,Lyon,Muneca,1,2026-11-16,Entregado
+NAV-0735,Emiliano,Ramirez,17,Francia,Lyon,Guitarra,2,2026-11-06,En preparacion
+NAV-0736,Matias,Ruiz,7,Mexico,Guadalajara,Plastilina,1,2026-11-15,Listo para envio
+NAV-0737,Valentina,Aguilar,4,Brasil,Rio de Janeiro,Set de pintura,2,2026-11-04,En preparacion
+NAV-0738,Diego,Castro,10,Uruguay,Salto,Patines,1,2026-11-02,En preparacion
+NAV-0739,Lia,Rodriguez,14,Espana,Valencia,Reloj inteligente,1,2026-11-26,En preparacion
+NAV-0740,Gabriela,Vargas,14,Francia,Paris,Tableta,3,2026-11-09,Enviado
+NAV-0741,Thiago,Salazar,3,Bolivia,Santa Cruz,Bloques de construccion,1,2026-12-10,Pendiente
+NAV-0742,Lucas,Pena,3,Brasil,Salvador,Bloques de construccion,1,2026-12-01,En preparacion
+NAV-0743,Lucas,Lopez,17,Uruguay,Punta del Este,Libro,1,2026-11-01,Listo para envio
+NAV-0744,Valeria,Ramirez,15,Bolivia,Santa Cruz,Patines,1,2026-12-10,En preparacion
+NAV-0745,Renata,Perez,11,Brasil,Sao Paulo,Set de pintura,2,2026-12-06,Pendiente
+NAV-0746,Pablo,Mendoza,12,Colombia,Medellin,Libro,1,2026-11-24,Pendiente
+NAV-0747,Leonardo,Ortiz,12,Brasil,Brasilia,Camara instantanea,1,2026-11-21,En preparacion
+NAV-0748,Valeria,Herrera,16,Bolivia,Santa Cruz,Juego de mesa,3,2026-11-29,Pendiente
+NAV-0749,David,Jimenez,7,Argentina,Rosario,Plastilina,1,2026-11-06,Enviado
+NAV-0750,Gabriel,Lopez,17,Francia,Marsella,Guitarra,1,2026-11-02,Enviado
+NAV-0751,Valeria,Perez,9,Espana,Barcelona,Set de pintura,1,2026-11-16,Pendiente
+NAV-0752,Lia,Sanchez,12,Peru,Trujillo,Bicicleta,1,2026-11-08,En preparacion
+NAV-0753,Bruno,Silva,7,Espana,Barcelona,Set de Lego,1,2026-12-13,Pendiente
+NAV-0754,Daniela,Ramirez,9,Uruguay,Montevideo,Rompecabezas,1,2026-11-17,En preparacion
+NAV-0755,Adrian,Suarez,14,Francia,Marsella,Camara instantanea,1,2026-11-14,Enviado
+NAV-0756,Andres,Martinez,2,Brasil,Sao Paulo,Muneca,1,2026-11-24,En preparacion
+NAV-0757,Nicolas,Rios,13,Argentina,Mendoza,Patineta,1,2026-11-15,En preparacion
+NAV-0758,Santiago,Perez,3,Bolivia,La Paz,Libro de cuentos,1,2026-12-10,Entregado
+NAV-0759,Joaquin,Rodriguez,6,Uruguay,Salto,Peluche,1,2026-11-06,Listo para envio
+NAV-0760,Antonella,Acosta,8,Brasil,Sao Paulo,Balon de futbol,1,2026-11-15,Pendiente
+NAV-0761,Emiliano,Salazar,14,Mexico,Monterrey,Tableta,2,2026-12-06,Entregado
+NAV-0762,Mariana,Benitez,6,Uruguay,Salto,Libro de cuentos,1,2026-11-09,En preparacion
+NAV-0763,Bruno,Flores,4,Argentina,Cordoba,Plastilina,1,2026-11-19,Pendiente
+NAV-0764,Joaquin,Flores,7,Peru,Arequipa,Juego de mesa,1,2026-11-24,Enviado
+NAV-0765,Daniela,Castro,14,Peru,Trujillo,Tableta,1,2026-11-07,En preparacion
+NAV-0766,Antonella,Molina,15,Venezuela,Caracas,Patines,1,2026-11-27,Enviado
+NAV-0767,Mariana,Paredes,4,Colombia,Bogota,Bicicleta,1,2026-11-27,Listo para envio
+NAV-0768,Lucia,Lopez,17,Venezuela,Caracas,Tableta,1,2026-11-11,Pendiente
+NAV-0769,Noa,Martinez,17,Chile,Valparaiso,Audifonos,1,2026-11-22,Listo para envio
+NAV-0770,Hugo,Ortiz,17,Colombia,Barranquilla,Balon de futbol,1,2026-11-22,En preparacion
+NAV-0771,Daniela,Molina,13,Uruguay,Montevideo,Set de pintura,1,2026-11-07,Entregado
+NAV-0772,Antonella,Gonzalez,6,Francia,Toulouse,Rompecabezas,3,2026-11-06,Enviado
+NAV-0773,Felipe,Medina,2,Colombia,Cali,Bloques de construccion,1,2026-11-22,Pendiente
+NAV-0774,Tomas,Gonzalez,1,Mexico,Guadalajara,Bloques de construccion,1,2026-11-20,Listo para envio
+NAV-0775,Laura,Cabrera,16,Espana,Sevilla,Patineta,1,2026-11-06,Listo para envio
+NAV-0776,Santiago,Fuentes,6,Ecuador,Cuenca,Rompecabezas,1,2026-11-18,En preparacion
+NAV-0777,Valentina,Garcia,13,Argentina,Rosario,Balon de futbol,1,2026-11-05,Listo para envio
+NAV-0778,Valeria,Salazar,5,Brasil,Salvador,Set de pintura,1,2026-11-26,Listo para envio
+NAV-0779,Hugo,Rios,4,Ecuador,Manta,Bloques de construccion,2,2026-11-08,Listo para envio
+NAV-0780,Benjamin,Campos,2,Espana,Barcelona,Sonajero,1,2026-11-23,En preparacion
+NAV-0781,Mateo,Cabrera,17,Espana,Madrid,Videojuego,2,2026-11-08,Pendiente
+NAV-0782,Martina,Ortiz,4,Mexico,Guadalajara,Bicicleta,1,2026-11-28,Pendiente
+NAV-0783,Noa,Martinez,10,Brasil,Sao Paulo,Guitarra,1,2026-11-21,Entregado
+NAV-0784,Elena,Vega,16,Chile,Santiago,Tableta,1,2026-11-15,Listo para envio
+NAV-0785,Lia,Flores,6,Colombia,Medellin,Bicicleta,1,2026-11-03,Listo para envio
+NAV-0786,Carla,Paredes,13,Bolivia,La Paz,Patineta,1,2026-11-29,Listo para envio
+NAV-0787,Mateo,Castro,11,Colombia,Barranquilla,Kit de ciencia,1,2026-11-12,En preparacion
+NAV-0788,Daniela,Herrera,8,Peru,Arequipa,Libro,1,2026-11-19,Listo para envio
+NAV-0789,Diego,Garcia,12,Bolivia,Cochabamba,Dron de juguete,1,2026-12-07,Entregado
+NAV-0790,Ana,Garcia,11,Francia,Toulouse,Juego de mesa,2,2026-11-02,Pendiente
+NAV-0791,Hugo,Acosta,8,Mexico,Puebla,Rompecabezas,2,2026-11-06,Listo para envio
+NAV-0792,Paula,Torres,11,Ecuador,Quito,Rompecabezas,1,2026-12-08,Pendiente
+NAV-0793,Daniel,Paredes,12,Colombia,Barranquilla,Guitarra,1,2026-11-28,En preparacion
+NAV-0794,Joaquin,Jimenez,16,Brasil,Brasilia,Mochila,1,2026-11-29,Pendiente
+NAV-0795,Thiago,Ortiz,1,Peru,Lima,Pelota,1,2026-11-23,Listo para envio
+NAV-0796,Mariana,Campos,7,Venezuela,Maracaibo,Rompecabezas,1,2026-12-10,Pendiente
+NAV-0797,Laura,Cabrera,2,Mexico,Monterrey,Bloques de construccion,1,2026-11-05,Listo para envio
+NAV-0798,Ana,Fuentes,10,Bolivia,Santa Cruz,Muneca articulada,1,2026-11-04,Listo para envio
+NAV-0799,Gabriel,Delgado,11,Bolivia,La Paz,Libro,1,2026-11-25,En preparacion
+NAV-0800,Andres,Lopez,16,Bolivia,Santa Cruz,Audifonos,1,2026-11-21,Pendiente
+NAV-0801,Felipe,Molina,10,Venezuela,Caracas,Kit de ciencia,2,2026-11-14,Pendiente
+NAV-0802,Carla,Romero,9,Francia,Paris,Videojuego,1,2026-11-17,Pendiente
+NAV-0803,Andres,Silva,5,Venezuela,Caracas,Juego de mesa,1,2026-11-07,Entregado
+NAV-0804,Sara,Gonzalez,10,Ecuador,Guayaquil,Rompecabezas,1,2026-11-20,Pendiente
+NAV-0805,Leonardo,Rodriguez,4,Argentina,Rosario,Triciclo,1,2026-11-10,En preparacion
+NAV-0806,Gabriel,Ramirez,4,Bolivia,La Paz,Pelota,1,2026-12-02,Listo para envio
+NAV-0807,Daniela,Benitez,10,Brasil,Salvador,Set de Lego,1,2026-11-12,Pendiente
+NAV-0808,Matias,Ruiz,14,Brasil,Sao Paulo,Videojuego,1,2026-12-07,Pendiente
+NAV-0809,Lucas,Cabrera,3,Bolivia,La Paz,Muneca,1,2026-11-10,En preparacion
+NAV-0810,Camila,Jimenez,14,Peru,Cusco,Bicicleta,1,2026-11-11,Entregado
+NAV-0811,Paula,Navarro,15,Venezuela,Maracaibo,Reloj inteligente,1,2026-11-09,En preparacion
+NAV-0812,Paula,Mendoza,3,Espana,Valencia,Muneca,1,2026-11-17,Listo para envio
+NAV-0813,Sofia,Medina,1,Brasil,Salvador,Bloques de construccion,1,2026-11-26,Pendiente
+NAV-0814,Nicolas,Castro,14,Bolivia,Cochabamba,Set de pintura,1,2026-12-06,Enviado
+NAV-0815,Bruno,Vega,15,Peru,Arequipa,Balon de futbol,2,2026-12-05,Listo para envio
+NAV-0816,Tomas,Sanchez,10,Mexico,Puebla,Juego de mesa,1,2026-12-11,Enviado
+NAV-0817,Valentina,Flores,5,Ecuador,Manta,Triciclo,1,2026-12-13,Pendiente
+NAV-0818,Ivan,Medina,16,Francia,Lyon,Guitarra,1,2026-11-06,En preparacion
+NAV-0819,Elena,Gonzalez,14,Chile,Santiago,Audifonos,1,2026-12-09,En preparacion
+NAV-0820,Thiago,Torres,16,Brasil,Sao Paulo,Tableta,3,2026-11-29,En preparacion
+NAV-0821,Martina,Garcia,1,Brasil,Rio de Janeiro,Libro de cuentos,1,2026-11-09,Enviado
+NAV-0822,David,Mendoza,1,Francia,Paris,Peluche,2,2026-11-03,Enviado
+NAV-0823,Thiago,Torres,5,Venezuela,Barquisimeto,Balon de futbol,1,2026-11-01,Listo para envio
+NAV-0824,Camila,Benitez,6,Espana,Barcelona,Balon de futbol,1,2026-11-07,En preparacion
+NAV-0825,Daniel,Guerrero,14,Espana,Barcelona,Tableta,1,2026-11-07,Entregado
+NAV-0826,Noa,Pena,6,Mexico,Monterrey,Carro de juguete,1,2026-11-22,Enviado
+NAV-0827,Gabriel,Pena,1,Francia,Marsella,Bloques de construccion,1,2026-11-23,En preparacion
+NAV-0828,Isabella,Silva,14,Chile,Valparaiso,Patines,1,2026-12-05,En preparacion
+NAV-0829,Santiago,Navarro,9,Uruguay,Salto,Patineta,2,2026-11-15,Pendiente
+NAV-0830,Santiago,Ortiz,5,Bolivia,Cochabamba,Triciclo,1,2026-11-19,Listo para envio
+NAV-0831,Mariana,Campos,2,Brasil,Sao Paulo,Carro de juguete,1,2026-11-22,Listo para envio
+NAV-0832,Lia,Aguilar,7,Espana,Sevilla,Set de Lego,1,2026-11-09,En preparacion
+NAV-0833,Felipe,Rojas,9,Colombia,Medellin,Muneca articulada,1,2026-12-07,Enviado
+NAV-0834,Joaquin,Jimenez,17,Espana,Madrid,Audifonos,1,2026-12-08,En preparacion
+NAV-0835,Antonella,Paredes,15,Bolivia,La Paz,Patines,1,2026-12-05,Listo para envio
+NAV-0836,Tomas,Aguilar,14,Mexico,Monterrey,Rompecabezas,1,2026-11-07,En preparacion
+NAV-0837,Mateo,Flores,17,Francia,Marsella,Guitarra,1,2026-11-14,En preparacion
+NAV-0838,David,Salazar,5,Espana,Valencia,Libro de cuentos,1,2026-11-18,En preparacion
+NAV-0839,David,Martinez,15,Brasil,Rio de Janeiro,Balon de futbol,3,2026-11-01,Listo para envio
+NAV-0840,Victoria,Silva,9,Bolivia,Santa Cruz,Muneca articulada,1,2026-12-04,En preparacion
+NAV-0841,Daniela,Silva,9,Bolivia,La Paz,Set de Lego,1,2026-11-20,Pendiente
+NAV-0842,Hugo,Molina,12,Uruguay,Salto,Mochila,1,2026-11-30,En preparacion
+NAV-0843,Bruno,Garcia,15,Venezuela,Caracas,Juego de mesa,1,2026-12-13,En preparacion
+NAV-0844,Valeria,Paredes,16,Peru,Cusco,Dron de juguete,1,2026-12-07,Enviado
+NAV-0845,Mateo,Romero,10,Mexico,Monterrey,Patineta,1,2026-11-16,Enviado
+NAV-0846,Lia,Castro,4,Uruguay,Punta del Este,Set de pintura,2,2026-11-19,En preparacion
+NAV-0847,Pablo,Silva,15,Uruguay,Montevideo,Tableta,1,2026-11-07,Listo para envio
+NAV-0848,Antonella,Rios,5,Mexico,Guadalajara,Triciclo,1,2026-11-29,Listo para envio
+NAV-0849,Valeria,Fuentes,3,Uruguay,Salto,Muneca,1,2026-12-07,Pendiente
+NAV-0850,Lia,Castro,17,Francia,Marsella,Balon de futbol,1,2026-11-11,Pendiente
+NAV-0851,Emma,Jimenez,16,Peru,Arequipa,Guitarra,1,2026-11-12,Pendiente
+NAV-0852,Santiago,Cruz,5,Colombia,Medellin,Carro de juguete,1,2026-11-07,En preparacion
+NAV-0853,Laura,Rojas,12,Argentina,Buenos Aires,Videojuego,1,2026-11-21,Enviado
+NAV-0854,Nicolas,Jimenez,12,Ecuador,Manta,Set de pintura,1,2026-12-04,En preparacion
+NAV-0855,Laura,Medina,5,Venezuela,Maracaibo,Triciclo,2,2026-11-22,Pendiente
+NAV-0856,Camila,Moreno,13,Uruguay,Punta del Este,Videojuego,1,2026-11-16,En preparacion
+NAV-0857,Lucas,Gonzalez,1,Uruguay,Salto,Peluche,1,2026-11-07,Enviado
+NAV-0858,Pablo,Pena,10,Argentina,Buenos Aires,Muneca articulada,1,2026-12-13,Enviado
+NAV-0859,Ivan,Benitez,7,Uruguay,Salto,Peluche,1,2026-11-27,Enviado
+NAV-0860,Elena,Castro,2,Brasil,Salvador,Peluche,1,2026-11-06,Listo para envio
+NAV-0861,Gabriel,Pena,4,Bolivia,Santa Cruz,Bloques de construccion,1,2026-11-30,En preparacion
+NAV-0862,Alejandro,Castro,15,Venezuela,Caracas,Camara instantanea,1,2026-11-17,Entregado
+NAV-0863,Sofia,Sanchez,17,Mexico,Guadalajara,Balon de futbol,1,2026-11-08,Enviado
+NAV-0864,Diego,Ramirez,10,Venezuela,Maracaibo,Muneca,1,2026-12-13,Listo para envio
+NAV-0865,Lucas,Pena,12,Francia,Toulouse,Patines,1,2026-11-23,En preparacion
+NAV-0866,Joaquin,Silva,13,Argentina,Buenos Aires,Guitarra,1,2026-11-04,Listo para envio
+NAV-0867,Pablo,Vargas,7,Venezuela,Maracaibo,Bicicleta,1,2026-11-12,En preparacion
+NAV-0868,Sara,Martinez,3,Argentina,Cordoba,Carro de juguete,1,2026-11-05,Listo para envio
+NAV-0869,Camila,Rodriguez,15,Bolivia,Santa Cruz,Videojuego,2,2026-11-01,Entregado
+NAV-0870,Adrian,Vega,14,Ecuador,Cuenca,Patines,1,2026-11-19,Listo para envio
+NAV-0871,Mateo,Paredes,1,Espana,Sevilla,Libro de cuentos,1,2026-11-15,Listo para envio
+NAV-0872,Sara,Ruiz,7,Colombia,Bogota,Plastilina,1,2026-11-19,En preparacion
+NAV-0873,Joaquin,Cabrera,7,Chile,Concepcion,Patineta,1,2026-12-09,Listo para envio
+NAV-0874,Nicolas,Romero,10,Argentina,Buenos Aires,Audifonos,3,2026-11-05,En preparacion
+NAV-0875,Thiago,Acosta,7,Bolivia,Cochabamba,Libro,1,2026-11-29,Listo para envio
+NAV-0876,Gabriela,Cruz,8,Peru,Lima,Patines,1,2026-11-18,Listo para envio
+NAV-0877,Laura,Guerrero,6,Bolivia,Cochabamba,Muneca articulada,1,2026-11-24,Pendiente
+NAV-0878,Laura,Salazar,12,Venezuela,Maracaibo,Reloj inteligente,1,2026-11-19,Enviado
+NAV-0879,Felipe,Ortiz,12,Uruguay,Salto,Juego de mesa,1,2026-11-26,Pendiente
+NAV-0880,Leonardo,Silva,15,Venezuela,Caracas,Balon de futbol,1,2026-11-19,En preparacion
+NAV-0881,Pablo,Silva,13,Uruguay,Salto,Patines,1,2026-12-01,Pendiente
+NAV-0882,Leonardo,Martinez,5,Mexico,Ciudad de Mexico,Carro de juguete,1,2026-12-11,En preparacion
+NAV-0883,Joaquin,Perez,7,Argentina,Buenos Aires,Juego de mesa,1,2026-11-12,En preparacion
+NAV-0884,Emiliano,Suarez,6,Bolivia,Cochabamba,Pelota,1,2026-12-03,Listo para envio
+NAV-0885,Paula,Jimenez,4,Bolivia,Santa Cruz,Rompecabezas,1,2026-11-30,Listo para envio
+NAV-0886,Elena,Sanchez,4,Espana,Valencia,Set de pintura,1,2026-12-12,Entregado
+NAV-0887,Emiliano,Rios,14,Mexico,Ciudad de Mexico,Set de Lego,1,2026-11-18,Listo para envio
+NAV-0888,Joaquin,Campos,9,Mexico,Puebla,Mochila,1,2026-11-16,En preparacion
+NAV-0889,Thiago,Vargas,17,Espana,Sevilla,Guitarra,1,2026-12-13,Listo para envio
+NAV-0890,Valentina,Ramirez,7,Espana,Barcelona,Muneca articulada,1,2026-12-10,Pendiente
+NAV-0891,Felipe,Aguilar,3,Peru,Cusco,Pelota,1,2026-12-06,Enviado
+NAV-0892,Clara,Garcia,2,Colombia,Medellin,Triciclo,1,2026-12-03,Pendiente
+NAV-0893,Ana,Romero,13,Chile,Santiago,Tableta,2,2026-12-08,Listo para envio
+NAV-0894,Bruno,Acosta,17,Ecuador,Guayaquil,Libro,1,2026-11-18,Pendiente
+NAV-0895,Adrian,Aguilar,1,Uruguay,Punta del Este,Libro de cuentos,1,2026-12-10,Listo para envio
+NAV-0896,Daniel,Acosta,13,Ecuador,Quito,Videojuego,1,2026-11-08,Enviado
+NAV-0897,Lucas,Flores,6,Ecuador,Guayaquil,Carro de juguete,1,2026-11-12,Enviado
+NAV-0898,Sara,Salazar,1,Brasil,Rio de Janeiro,Libro de cuentos,1,2026-11-11,En preparacion
+NAV-0899,Hugo,Paredes,9,Ecuador,Cuenca,Libro,1,2026-11-29,Enviado
+NAV-0900,Laura,Delgado,16,Espana,Sevilla,Bicicleta,1,2026-11-27,En preparacion
+NAV-0901,Daniela,Morales,9,Espana,Barcelona,Dron de juguete,1,2026-12-01,Listo para envio
+NAV-0902,Diego,Rojas,1,Bolivia,Cochabamba,Sonajero,2,2026-11-12,Entregado
+NAV-0903,Nicolas,Medina,16,Francia,Paris,Bicicleta,1,2026-12-10,Enviado
+NAV-0904,Laura,Vargas,13,Chile,Concepcion,Set de pintura,1,2026-11-12,En preparacion
+NAV-0905,Lucas,Perez,1,Argentina,Cordoba,Peluche,1,2026-11-24,En preparacion
+NAV-0906,Isabella,Acosta,12,Bolivia,Santa Cruz,Set de Lego,1,2026-11-06,En preparacion
+NAV-0907,Noa,Rios,13,Brasil,Sao Paulo,Tableta,1,2026-12-04,Entregado
+NAV-0908,Gabriel,Benitez,3,Brasil,Sao Paulo,Bloques de construccion,2,2026-12-10,Enviado
+NAV-0909,Gabriel,Ramirez,10,Francia,Paris,Muneca,1,2026-12-02,Listo para envio
+NAV-0910,Paula,Pena,13,Mexico,Ciudad de Mexico,Patineta,1,2026-11-24,Enviado
+NAV-0911,Carla,Rodriguez,5,Espana,Sevilla,Patines,1,2026-11-28,Listo para envio
+NAV-0912,Santiago,Ruiz,9,Mexico,Guadalajara,Videojuego,3,2026-12-09,Enviado
+NAV-0913,Carla,Delgado,2,Ecuador,Cuenca,Peluche,1,2026-12-01,En preparacion
+NAV-0914,Martina,Paredes,6,Francia,Toulouse,Peluche,1,2026-11-28,En preparacion
+NAV-0915,Clara,Garcia,7,Colombia,Medellin,Patineta,1,2026-12-03,Pendiente
+NAV-0916,Alba,Navarro,15,Colombia,Barranquilla,Patines,1,2026-12-07,Enviado
+NAV-0917,Ana,Lopez,17,Uruguay,Salto,Balon de futbol,1,2026-12-05,En preparacion
+NAV-0918,Valeria,Vega,3,Chile,Santiago,Bloques de construccion,1,2026-11-22,Listo para envio
+NAV-0919,Elena,Sanchez,3,Argentina,Rosario,Bloques de construccion,1,2026-11-19,Listo para envio
+NAV-0920,Lucas,Jimenez,6,Espana,Valencia,Peluche,1,2026-11-14,Entregado
+NAV-0921,Noa,Perez,15,Brasil,Rio de Janeiro,Patines,1,2026-11-16,En preparacion
+NAV-0922,Daniel,Martinez,7,Chile,Concepcion,Balon de futbol,1,2026-11-17,Pendiente
+NAV-0923,Ana,Salazar,3,Brasil,Rio de Janeiro,Rompecabezas,1,2026-11-25,En preparacion
+NAV-0924,Camila,Castro,1,Colombia,Medellin,Peluche,1,2026-12-11,En preparacion
+NAV-0925,Julieta,Rios,9,Brasil,Brasilia,Muneca articulada,1,2026-11-15,En preparacion
+NAV-0926,Tomas,Cruz,13,Colombia,Medellin,Patines,2,2026-12-13,En preparacion
+NAV-0927,Isabella,Cabrera,12,Mexico,Monterrey,Videojuego,2,2026-11-21,Listo para envio
+NAV-0928,Daniel,Aguilar,16,Bolivia,Cochabamba,Balon de futbol,1,2026-12-13,Enviado
+NAV-0929,Pablo,Lopez,10,Colombia,Medellin,Guitarra,1,2026-11-24,Pendiente
+NAV-0930,Tomas,Benitez,11,Francia,Paris,Set de pintura,2,2026-11-16,En preparacion
+NAV-0931,Sebastian,Gonzalez,6,Espana,Madrid,Bloques de construccion,2,2026-11-22,Listo para envio
+NAV-0932,Lucia,Guerrero,6,Colombia,Bogota,Plastilina,1,2026-12-03,Listo para envio
+NAV-0933,Renata,Fuentes,10,Ecuador,Cuenca,Rompecabezas,1,2026-11-30,Listo para envio
+NAV-0934,Bruno,Campos,9,Francia,Marsella,Libro,1,2026-11-09,Listo para envio
+NAV-0935,Noa,Castro,15,Venezuela,Barquisimeto,Mochila,1,2026-12-10,Enviado
+NAV-0936,Santiago,Cabrera,5,Francia,Lyon,Pelota,1,2026-11-18,Pendiente
+NAV-0937,Isabella,Gonzalez,11,Bolivia,La Paz,Videojuego,1,2026-12-08,En preparacion
+NAV-0938,Mariana,Ramirez,5,Argentina,Mendoza,Muneca,1,2026-11-25,Entregado
+NAV-0939,Camila,Garcia,14,Mexico,Puebla,Set de Lego,1,2026-11-24,En preparacion
+NAV-0940,Daniela,Gonzalez,9,Venezuela,Barquisimeto,Muneca,1,2026-11-04,Listo para envio
+NAV-0941,Noa,Perez,5,Uruguay,Salto,Rompecabezas,1,2026-11-26,Listo para envio
+NAV-0942,Alejandro,Ramirez,2,Brasil,Brasilia,Peluche,2,2026-11-20,Pendiente
+NAV-0943,Ana,Cabrera,8,Ecuador,Cuenca,Rompecabezas,1,2026-11-21,En preparacion
+NAV-0944,Matias,Delgado,13,Colombia,Bogota,Patineta,1,2026-12-07,Listo para envio
+NAV-0945,Mariana,Morales,4,Argentina,Buenos Aires,Peluche,1,2026-12-11,Pendiente
+NAV-0946,Lia,Pena,4,Chile,Concepcion,Muneca,1,2026-12-09,Listo para envio
+NAV-0947,Antonella,Suarez,16,Francia,Paris,Reloj inteligente,1,2026-11-26,En preparacion
+NAV-0948,Lucia,Acosta,14,Venezuela,Maracaibo,Juego de mesa,1,2026-11-21,Listo para envio
+NAV-0949,Lucia,Martinez,4,Peru,Lima,Bicicleta,1,2026-11-18,En preparacion
+NAV-0950,Mariana,Silva,6,Espana,Sevilla,Bloques de construccion,3,2026-11-23,Enviado
+NAV-0951,Matias,Torres,7,Mexico,Puebla,Muneca articulada,1,2026-11-01,En preparacion
+NAV-0952,Gabriela,Perez,5,Brasil,Brasilia,Triciclo,1,2026-11-14,Entregado
+NAV-0953,Joaquin,Pena,9,Uruguay,Salto,Set de pintura,2,2026-11-29,En preparacion
+NAV-0954,Joaquin,Delgado,9,Mexico,Guadalajara,Rompecabezas,1,2026-11-07,En preparacion
+NAV-0955,David,Moreno,10,Espana,Sevilla,Balon de futbol,1,2026-11-25,En preparacion
+NAV-0956,Antonella,Acosta,13,Colombia,Barranquilla,Guitarra,1,2026-11-18,Pendiente
+NAV-0957,Hugo,Martinez,12,Espana,Barcelona,Mochila,1,2026-11-27,En preparacion
+NAV-0958,Victoria,Medina,3,Colombia,Medellin,Rompecabezas,1,2026-12-01,Listo para envio
+NAV-0959,Pablo,Pena,6,Ecuador,Guayaquil,Set de pintura,1,2026-11-07,Entregado
+NAV-0960,Mateo,Delgado,7,Venezuela,Caracas,Patineta,1,2026-11-16,Listo para envio
+NAV-0961,Ivan,Cabrera,3,Chile,Valparaiso,Muneca,1,2026-12-01,Enviado
+NAV-0962,Alejandro,Silva,5,Ecuador,Manta,Muneca articulada,1,2026-11-22,Enviado
+NAV-0963,Emiliano,Cruz,14,Francia,Lyon,Juego de mesa,1,2026-12-02,Pendiente
+NAV-0964,David,Silva,13,Brasil,Salvador,Guitarra,2,2026-12-01,En preparacion
+NAV-0965,Valeria,Jimenez,15,Francia,Paris,Reloj inteligente,2,2026-11-10,Pendiente
+NAV-0966,Adrian,Cruz,17,Francia,Lyon,Videojuego,1,2026-11-06,Enviado
+NAV-0967,Alejandro,Rios,12,Chile,Concepcion,Mochila,2,2026-11-24,En preparacion
+NAV-0968,Elena,Molina,5,Peru,Trujillo,Carro de juguete,1,2026-11-29,Pendiente
+NAV-0969,Benjamin,Castro,9,Mexico,Ciudad de Mexico,Mochila,3,2026-11-15,Pendiente
+NAV-0970,Alejandro,Torres,3,Argentina,Cordoba,Carro de juguete,1,2026-11-17,Listo para envio
+NAV-0971,Isabella,Gonzalez,2,Venezuela,Caracas,Bloques de construccion,1,2026-12-10,Pendiente
+NAV-0972,Martina,Acosta,3,Bolivia,Santa Cruz,Bloques de construccion,1,2026-11-29,Pendiente
+NAV-0973,Gabriel,Vega,8,Brasil,Rio de Janeiro,Set de pintura,1,2026-11-09,En preparacion
+NAV-0974,Mariana,Silva,5,Francia,Lyon,Patines,1,2026-12-01,Listo para envio
+NAV-0975,Ana,Fuentes,8,Mexico,Monterrey,Rompecabezas,1,2026-11-26,Listo para envio
+NAV-0976,Lucas,Suarez,9,Brasil,Brasilia,Plastilina,1,2026-11-25,Listo para envio
+NAV-0977,Victoria,Vargas,2,Colombia,Medellin,Bloques de construccion,1,2026-11-15,En preparacion
+NAV-0978,Laura,Cruz,4,Venezuela,Barquisimeto,Bloques de construccion,1,2026-11-14,Listo para envio
+NAV-0979,Pablo,Vargas,14,Francia,Marsella,Bicicleta,1,2026-11-19,Listo para envio
+NAV-0980,Victoria,Mendoza,12,Mexico,Guadalajara,Set de Lego,1,2026-11-19,Listo para envio
+NAV-0981,David,Rodriguez,6,Uruguay,Montevideo,Muneca,1,2026-11-22,Enviado
+NAV-0982,Antonella,Herrera,6,Chile,Santiago,Plastilina,1,2026-11-01,Listo para envio
+NAV-0983,Gabriel,Lopez,14,Bolivia,Cochabamba,Dron de juguete,1,2026-11-13,Listo para envio
+NAV-0984,Joaquin,Vega,2,Peru,Cusco,Pelota,1,2026-11-26,Enviado
+NAV-0985,Lucia,Ramirez,8,Brasil,Rio de Janeiro,Balon de futbol,1,2026-11-29,En preparacion
+NAV-0986,Camila,Fuentes,10,Argentina,Rosario,Bicicleta,1,2026-11-26,Listo para envio
+NAV-0987,Ana,Silva,3,Venezuela,Caracas,Triciclo,1,2026-12-10,Listo para envio
+NAV-0988,Paula,Rodriguez,10,Mexico,Ciudad de Mexico,Patineta,1,2026-11-25,Listo para envio
+NAV-0989,Samuel,Rojas,10,Espana,Barcelona,Kit de ciencia,2,2026-11-04,Enviado
+NAV-0990,Mariana,Rios,7,Ecuador,Manta,Muneca articulada,1,2026-11-18,Pendiente
+NAV-0991,Ivan,Acosta,12,Bolivia,Santa Cruz,Patineta,1,2026-11-13,Enviado
+NAV-0992,Valeria,Castro,17,Bolivia,Cochabamba,Audifonos,1,2026-11-21,Pendiente
+NAV-0993,Emma,Ortiz,16,Mexico,Monterrey,Videojuego,1,2026-12-08,Entregado
+NAV-0994,Alejandro,Moreno,6,Argentina,Cordoba,Mochila,1,2026-11-29,Enviado
+NAV-0995,Valentina,Medina,4,Espana,Sevilla,Libro de cuentos,1,2026-11-06,Listo para envio
+NAV-0996,Paula,Castro,11,Bolivia,Cochabamba,Mochila,1,2026-11-08,En preparacion
+NAV-0997,Paula,Castro,16,Argentina,Mendoza,Patineta,1,2026-11-24,Entregado
+NAV-0998,Bruno,Perez,3,Brasil,Sao Paulo,Pelota,1,2026-12-11,En preparacion
+NAV-0999,Elena,Navarro,5,Espana,Madrid,Bloques de construccion,1,2026-12-10,En preparacion
+NAV-1000,Sofia,Flores,14,Brasil,Sao Paulo,Dron de juguete,1,2026-11-03,Pendiente

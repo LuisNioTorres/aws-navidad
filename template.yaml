@@ -1,0 +1,279 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Transform: AWS::Serverless-2016-10-31
+Description: >
+  Operacion Navidad en la Nube - Registros del Polo Norte resistentes al Grinch.
+  DynamoDB (PITR + Streams) + Lambda + API Gateway + S3 Object Lock + CloudFront + SNS.
+
+Parameters:
+  ClaveElfo:
+    Type: String
+    NoEcho: true
+    MinLength: 6
+    Description: Clave de los elfos para operaciones de escritura en la app.
+  CorreoAlertas:
+    Type: String
+    Description: Correo del equipo que recibe las alertas del Guardian (SNS).
+
+Globals:
+  Function:
+    Runtime: python3.12
+    CodeUri: backend/
+    Timeout: 60
+    MemorySize: 512
+    Architectures: [arm64]
+    Environment:
+      Variables:
+        TABLA: !Ref TablaSolicitudes
+        TABLA_INCIDENTES: !Ref TablaIncidentes
+        BUCKET_DIARIO: !Ref BucketDiario
+        SECRET_ARN: !Ref SecretoNavidad
+        TOPIC_ARN: !Ref TopicoAlertas
+
+Resources:
+  # Datos
+  TablaSolicitudes:
+    Type: AWS::DynamoDB::Table
+    DeletionPolicy: Retain
+    Properties:
+      TableName: !Sub "${AWS::StackName}-solicitudes"
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - { AttributeName: id_solicitud, AttributeType: S }
+      KeySchema:
+        - { AttributeName: id_solicitud, KeyType: HASH }
+      PointInTimeRecoverySpecification:
+        PointInTimeRecoveryEnabled: true
+      StreamSpecification:
+        StreamViewType: NEW_AND_OLD_IMAGES
+      DeletionProtectionEnabled: true
+
+  TablaIncidentes:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      TableName: !Sub "${AWS::StackName}-incidentes"
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - { AttributeName: pk, AttributeType: S }
+        - { AttributeName: sk, AttributeType: S }
+      KeySchema:
+        - { AttributeName: pk, KeyType: HASH }
+        - { AttributeName: sk, KeyType: RANGE }
+      TimeToLiveSpecification:
+        AttributeName: expira
+        Enabled: true
+
+  # Diario inmutable: cada cambio de la tabla queda aqui, con Object Lock (WORM)
+  BucketDiario:
+    Type: AWS::S3::Bucket
+    DeletionPolicy: Retain
+    Properties:
+      ObjectLockEnabled: true
+      VersioningConfiguration: { Status: Enabled }
+      ObjectLockConfiguration:
+        ObjectLockEnabled: Enabled
+        Rule:
+          DefaultRetention: { Mode: GOVERNANCE, Days: 1 }
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+
+  SecretoNavidad:
+    Type: AWS::SecretsManager::Secret
+    Properties:
+      Description: Clave HMAC para firmar registros + clave de elfos
+      GenerateSecretString:
+        SecretStringTemplate: !Sub '{"clave_elfo":"${ClaveElfo}"}'
+        GenerateStringKey: hmac
+        PasswordLength: 48
+        ExcludePunctuation: true
+
+  TopicoAlertas:
+    Type: AWS::SNS::Topic
+    Properties:
+      DisplayName: Guardian del Polo Norte
+      Subscription:
+        - { Protocol: email, Endpoint: !Ref CorreoAlertas }
+
+  # Lambdas
+  ApiFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      Handler: api.handler
+      Policies:
+        - DynamoDBCrudPolicy: { TableName: !Ref TablaSolicitudes }
+        - DynamoDBCrudPolicy: { TableName: !Ref TablaIncidentes }
+        - S3ReadPolicy: { BucketName: !Ref BucketDiario }
+        - AWSSecretsManagerGetSecretValuePolicy: { SecretArn: !Ref SecretoNavidad }
+        - Statement:
+            - Effect: Allow
+              Action: lambda:ListEventSourceMappings
+              Resource: "*"
+      Environment:
+        Variables:
+          GUARDIAN_FN: !Ref GuardianFunction
+      Events:
+        Api:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref HttpApi
+            Path: /api/{proxy+}
+            Method: ANY
+
+  DiarioFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      Handler: diario.handler
+      Policies:
+        - S3WritePolicy: { BucketName: !Ref BucketDiario }
+        - AWSSecretsManagerGetSecretValuePolicy: { SecretArn: !Ref SecretoNavidad }
+      Events:
+        Stream:
+          Type: DynamoDB
+          Properties:
+            Stream: !GetAtt TablaSolicitudes.StreamArn
+            StartingPosition: TRIM_HORIZON
+            BatchSize: 100
+            MaximumBatchingWindowInSeconds: 1
+
+  # El Guardian nace APAGADO (Enabled: false). Se enciende en vivo durante la demo.
+  GuardianFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      Handler: guardian.handler
+      Policies:
+        - DynamoDBCrudPolicy: { TableName: !Ref TablaSolicitudes }
+        - DynamoDBCrudPolicy: { TableName: !Ref TablaIncidentes }
+        - S3ReadPolicy: { BucketName: !Ref BucketDiario }
+        - AWSSecretsManagerGetSecretValuePolicy: { SecretArn: !Ref SecretoNavidad }
+        - SNSPublishMessagePolicy: { TopicName: !GetAtt TopicoAlertas.TopicName }
+      Events:
+        Stream:
+          Type: DynamoDB
+          Properties:
+            Stream: !GetAtt TablaSolicitudes.StreamArn
+            StartingPosition: LATEST
+            BatchSize: 100
+            MaximumBatchingWindowInSeconds: 0
+            Enabled: false
+
+  HttpApi:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      CorsConfiguration:
+        AllowOrigins: ["*"]
+        AllowMethods: ["*"]
+        AllowHeaders: ["content-type", "x-clave-elfo"]
+
+  # Grinch
+  # Simula una credencial filtrada: acceso directo a la tabla, sin pasar por la app.
+  UsuarioGrinch:
+    Type: AWS::IAM::User
+    Properties:
+      UserName: !Sub "${AWS::StackName}-grinch-filtrado"
+      Policies:
+        - PolicyName: acceso-filtrado
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action:
+                  - dynamodb:Scan
+                  - dynamodb:GetItem
+                  - dynamodb:PutItem
+                  - dynamodb:UpdateItem
+                  - dynamodb:DeleteItem
+                Resource: !GetAtt TablaSolicitudes.Arn
+
+  ClaveGrinch:
+    Type: AWS::IAM::AccessKey
+    Properties:
+      UserName: !Ref UsuarioGrinch
+
+  # Frontend
+  BucketWeb:
+    Type: AWS::S3::Bucket
+    Properties:
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+
+  OacWeb:
+    Type: AWS::CloudFront::OriginAccessControl
+    Properties:
+      OriginAccessControlConfig:
+        Name: !Sub "${AWS::StackName}-oac"
+        OriginAccessControlOriginType: s3
+        SigningBehavior: always
+        SigningProtocol: sigv4
+
+  Distribucion:
+    Type: AWS::CloudFront::Distribution
+    Properties:
+      DistributionConfig:
+        Enabled: true
+        Comment: Operacion Navidad en la Nube
+        DefaultRootObject: index.html
+        HttpVersion: http2
+        Origins:
+          - Id: web
+            DomainName: !GetAtt BucketWeb.RegionalDomainName
+            OriginAccessControlId: !GetAtt OacWeb.Id
+            S3OriginConfig: { OriginAccessIdentity: "" }
+          - Id: api
+            DomainName: !Sub "${HttpApi}.execute-api.${AWS::Region}.amazonaws.com"
+            CustomOriginConfig: { OriginProtocolPolicy: https-only }
+        DefaultCacheBehavior:
+          TargetOriginId: web
+          ViewerProtocolPolicy: redirect-to-https
+          CachePolicyId: 4135ea2d-6df8-44a3-9df3-4b5a84be39ad # CachingDisabled (demo en vivo)
+        CacheBehaviors:
+          - PathPattern: /api/*
+            TargetOriginId: api
+            ViewerProtocolPolicy: redirect-to-https
+            AllowedMethods: [GET, HEAD, OPTIONS, PUT, PATCH, POST, DELETE]
+            CachePolicyId: 4135ea2d-6df8-44a3-9df3-4b5a84be39ad # CachingDisabled
+            OriginRequestPolicyId: b689b0a8-53d0-40ab-baf2-68738e2966ac # AllViewerExceptHostHeader
+
+  PoliticaBucketWeb:
+    Type: AWS::S3::BucketPolicy
+    Properties:
+      Bucket: !Ref BucketWeb
+      PolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal: { Service: cloudfront.amazonaws.com }
+            Action: s3:GetObject
+            Resource: !Sub "${BucketWeb.Arn}/*"
+            Condition:
+              StringEquals:
+                AWS:SourceArn: !Sub "arn:aws:cloudfront::${AWS::AccountId}:distribution/${Distribucion}"
+
+Outputs:
+  UrlApp:
+    Value: !Sub "https://${Distribucion.DomainName}"
+  DistribucionId:
+    Value: !Ref Distribucion
+  BucketWeb:
+    Value: !Ref BucketWeb
+  BucketDiario:
+    Value: !Ref BucketDiario
+  Tabla:
+    Value: !Ref TablaSolicitudes
+  TablaIncidentes:
+    Value: !Ref TablaIncidentes
+  SecretArn:
+    Value: !Ref SecretoNavidad
+  TopicArn:
+    Value: !Ref TopicoAlertas
+  GuardianFunction:
+    Value: !Ref GuardianFunction
+  GrinchAccessKeyId:
+    Value: !Ref ClaveGrinch
+  GrinchSecretAccessKey:
+    Description: Credencial "filtrada" del Grinch (solo para la simulacion del ataque)
+    Value: !GetAtt ClaveGrinch.SecretAccessKey
