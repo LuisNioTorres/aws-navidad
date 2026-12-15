@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Polo Norte · Centro de Operaciones</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="nieve" aria-hidden="true"></canvas>
+
+  <header class="top">
+    <div class="marca">
+      <span class="estrella">✦</span>
+      <div>
+        <h1>Polo Norte <em>·</em> Centro de Operaciones</h1>
+        <p>Registros navideños en AWS, resistentes al Grinch</p>
+      </div>
+    </div>
+    <div class="chips">
+      <span class="chip" id="chipGuardian" title="Lambda Guardián (DynamoDB Stream)">Guardián: …</span>
+      <span class="chip" id="chipVivo">● En vivo</span>
+      <button class="btn fantasma" id="btnLogin">🔑 Entrar como elfo</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="kpis" id="kpis"></section>
+
+    <section class="grid2">
+      <article class="panel integridad" id="panelIntegridad">
+        <header>
+          <h2>Integridad de los registros</h2>
+          <span class="sello" id="sello">Sin verificar</span>
+        </header>
+        <div class="huellas">
+          <div><label>Huella esperada (línea base + diario inmutable)</label><code id="hEsp">—</code></div>
+          <div><label>Huella actual (DynamoDB)</label><code id="hAct">—</code></div>
+        </div>
+        <div class="conteo" id="conteo"></div>
+        <div class="acciones">
+          <button class="btn" id="btnVerificar">🔍 Verificar integridad</button>
+          <button class="btn rojo" id="btnRestaurar">⏳ Máquina del Tiempo</button>
+          <input type="datetime-local" id="hasta" step="1" title="Opcional: restaurar al estado de este instante">
+        </div>
+        <ul class="problemas" id="problemas"></ul>
+      </article>
+
+      <article class="panel">
+        <header>
+          <h2>Guardián · incidentes</h2>
+          <span class="sub">Detección y reversión automáticas</span>
+        </header>
+        <ul class="feed" id="incidentes"><li class="vacio">Sin incidentes.</li></ul>
+        <header class="sep">
+          <h2>Diario inmutable</h2>
+          <span class="sub">S3 Object Lock · últimos 30 min</span>
+        </header>
+        <ul class="feed diario" id="diario"></ul>
+      </article>
+    </section>
+
+    <section class="panel">
+      <header>
+        <h2>Solicitudes de regalos</h2>
+        <div class="filtros">
+          <input id="buscar" placeholder="Buscar nombre, ciudad, regalo, ID…">
+          <select id="filtroEstado"><option value="">Todos los estados</option></select>
+          <select id="filtroPais"><option value="">Todos los países</option></select>
+          <button class="btn" id="btnNuevo">＋ Nueva solicitud</button>
+        </div>
+      </header>
+      <div class="tabla-wrap">
+        <table>
+          <thead><tr>
+            <th>ID</th><th>Niño/a</th><th>Edad</th><th>País · Ciudad</th><th>Regalo</th><th>Cant.</th><th>Fecha</th><th>Estado</th><th>Firma</th><th></th>
+          </tr></thead>
+          <tbody id="filas"></tbody>
+        </table>
+      </div>
+      <div class="paginacion" id="paginacion"></div>
+    </section>
+  </main>
+
+  <footer>Amazon DynamoDB · AWS Lambda · Amazon API Gateway · Amazon S3 (Object Lock) · Amazon CloudFront · Amazon SNS · AWS Secrets Manager · AWS SAM</footer>
+
+  <dialog id="dlgForm">
+    <form method="dialog" id="form">
+      <h3 id="formTitulo">Solicitud</h3>
+      <div class="campos">
+        <label>Nombre<input name="nombre" required maxlength="80"></label>
+        <label>Apellido<input name="apellido" required maxlength="80"></label>
+        <label>Edad<input name="edad" type="number" min="0" max="120" required></label>
+        <label>País<input name="pais" required maxlength="80"></label>
+        <label>Ciudad<input name="ciudad" required maxlength="80"></label>
+        <label>Regalo<input name="regalo" required maxlength="80"></label>
+        <label>Cantidad<input name="cantidad" type="number" min="1" max="99" required></label>
+        <label>Fecha solicitud<input name="fecha_solicitud" type="date" required></label>
+        <label>Estado<select name="estado_entrega"></select></label>
+      </div>
+      <p class="error" id="formError"></p>
+      <menu><button value="cancel" class="btn fantasma" formnovalidate>Cancelar</button><button value="ok" class="btn">Guardar y firmar</button></menu>
+    </form>
+  </dialog>
+
+  <dialog id="dlgLogin">
+    <form method="dialog" id="formLogin">
+      <h3>Acceso de elfos</h3>
+      <p class="sub">Las escrituras requieren la clave de elfo (guardada en AWS Secrets Manager).</p>
+      <input type="password" name="clave" placeholder="Clave de elfo" required>
+      <p class="error" id="loginError"></p>
+      <menu><button value="cancel" class="btn fantasma" formnovalidate>Cancelar</button><button value="ok" class="btn">Entrar</button></menu>
+    </form>
+  </dialog>
+
+  <div id="toasts"></div>
+  <script src="app.js"></script>
+</body>
+</html>
